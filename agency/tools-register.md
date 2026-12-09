@@ -9,6 +9,7 @@ approved by the owner before use (CLAUDE.md S6). Never write keys here.
 | Claude Code (claude.ai/code) | Primary coding agent | Subscription | Owner | In use | |
 | Python 3 (stdlib) | Scripts | Free | — | In use | Preinstalled in cloud sessions |
 | Playwright + Chromium | Website screenshots/QA | Free | — | Available in cloud sessions | Preinstalled; not added as a dependency |
+| Remotion Agent Skills (remotion-dev/skills) | 14 official skills for code-made videos (`remotion-best-practices` and others) | Free skills; Remotion itself free for individuals and companies of up to 3 people (UNVERIFIED: check remotion.dev/license) | — | Installed 2026-12-09 | Third-party, see skills-lock.json; do not edit |
 | GitHub Actions | Automated checks | Free tier minutes | Owner | Configured, see docs/STATUS.md | |
 | Google Search Console | SEO data | Free | Client | Not connected | Owner exports data manually |
 | Google Business Profile | Local SEO | Free | Client | Not connected | |
