@@ -28,6 +28,9 @@ Last updated: 2026-11-03. Only items under "Tested" were actually run.
 ## Content made with the workspace
 - `content/antikythera-mechanism/`: 32 s vertical explainer video with an ElevenLabs voiceover (stock voice "George"; the earlier free Kokoro version is kept as a fallback). Rendered and checked: the asset audit, the layout check and the sound sync (5/5 cuts on the beat) passed, and Whisper's transcript of the final MP4 matches the script. Regenerating the voice needs the ElevenLabs key saved on the cloud environment (it is), or Kokoro reinstalled for the free version. See its README.
 
+## Products
+- `products/movie-radar/`: **Movie Radar**, a Next.js + Supabase web app (personalised movie discovery and verified ticket alerts for Visakhapatnam). Tested on 2026-12-12 in demo mode only: lint, typecheck, 59 unit/integration tests, 30 RLS checks on a local Postgres 16, production build, and 19 Playwright journeys (signup → Movie DNA → alerts → WhatsApp OTP → owner opens bookings → simulated alerts → no duplicates → account deletion; no overflow at 360/768/1280px). **Untested against live Supabase, TMDB, Resend and WhatsApp; not deployed.** See its README and `docs/DEPLOYMENT.md`.
+
 ## Not built yet (by design) 🚧
 - Any integration that sends, publishes or deploys (email, social, ads, hosting, CRM). See [ROADMAP.md](ROADMAP.md).
 - Persistent storage for client files. Client data is git-ignored and temporary in cloud sessions;
