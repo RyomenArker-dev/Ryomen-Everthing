@@ -1,755 +1,839 @@
 {
-  "version": 1,
   "skills": {
     "60fps-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/60fps-animation/SKILL.md",
-      "computedHash": "d832ea4a0dc07c18483d4fd39352c65e4daa2f298998290730cf159df30f400e"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "ab-testing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ab-testing/SKILL.md",
-      "computedHash": "411f8b415f214ccd1bd731952ac741af7313e7de010ef602de4300d24b1c1b24"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "accessible-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/accessible-animation/SKILL.md",
-      "computedHash": "46695e422851b64f2b680924584ba9f7690309c109b6d98925ef3021b139167c"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "ad-creative": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ad-creative/SKILL.md",
-      "computedHash": "62469b7b8e594424cd313527c6b45e0749242a27955b1f80dcfc7f0c12d13d2d"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "ad-creative-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ad-creative-video/SKILL.md",
-      "computedHash": "94c33e3435abd802773c4b7e6058f3d47456bc56354d87b1e6fc2b689757735d"
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
     },
     "ads": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ads/SKILL.md",
-      "computedHash": "a61bbfab0fab52626d5c9ae54c1ea60408bad80d4b1028f6e1f1e459e8053023"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "after-effects": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/after-effects/SKILL.md",
-      "computedHash": "9db077d9664f5c45157c53b754d3c72bb346999a260c63d3d4892745a3eefd02"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "ai-seo": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ai-seo/SKILL.md",
-      "computedHash": "c55f45e5100e0ed83feaa89add9a765c010bd8adbfdf4c33865c014fccdd3618"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "analytics": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/analytics/SKILL.md",
-      "computedHash": "5ffac703d3668127f5aa01dc65f34a0dd8b6b1080d40931414bbdd896278eebb"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "animated-infographic": {
-      "source": "iart-ai/data-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/animated-infographic/SKILL.md",
-      "computedHash": "4f9770d38b1f9b2a62fb424971e85c7bf1e94153ed18ffcc283b4ed05c104b68"
+      "source": "iart-ai/data-animation-skills",
+      "sourceType": "github"
     },
     "animation-principles": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/animation-principles/SKILL.md",
-      "computedHash": "140b00a44e08aa7649fb1cce1c48670ff2e76f3889fbac0b5311cc5bb818d7b7"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "ascii-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/ascii-animation/SKILL.md",
-      "computedHash": "cc219b1851f713f76934a2738ccdcec37d4a266f1d20ecc346487290cc40d2fb"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "aso": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/aso/SKILL.md",
-      "computedHash": "f76655de874f6317030343397aa47ae61f3c80eb6a4467bada0aac282c6a8d34"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "attribution": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/attribution/SKILL.md",
-      "computedHash": "5a6e2275aa5c0b85d69c8297054ca3589c131ac37be809c73615e08a6eeb8cb1"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "audiogram": {
-      "source": "iart-ai/youtube-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/audiogram/SKILL.md",
-      "computedHash": "fc86a13a622c0177a364de1ced4161c894ab5a141ec859ce0e6f436baeeb57ec"
+      "source": "iart-ai/youtube-video-skills",
+      "sourceType": "github"
     },
     "beat-sync-editing": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/beat-sync-editing/SKILL.md",
-      "computedHash": "4089a0b65782c529ebd4fe9a576588fb51cf716573b4d683b0494e6554e61e03"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "brand-motion-guidelines": {
-      "source": "iart-ai/freelance-motion-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/brand-motion-guidelines/SKILL.md",
-      "computedHash": "50b10b1630764e7aa44eb1b6754711f3be4743d6cc6adf5c41872455d9f9c3b9"
+      "source": "iart-ai/freelance-motion-skills",
+      "sourceType": "github"
     },
     "caption-animation": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/caption-animation/SKILL.md",
-      "computedHash": "e42c4828d3c6115dfb4d8fd3c3fd485b8e6a89c35a8835eee6dae39fb83210a4"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "chart-animation": {
-      "source": "iart-ai/data-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/chart-animation/SKILL.md",
-      "computedHash": "51b5bd9e8f6a9f4bd6e14044634f10450f2f4cf8e5aca44dd246ae710d2135bc"
+      "source": "iart-ai/data-animation-skills",
+      "sourceType": "github"
     },
     "churn-prevention": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/churn-prevention/SKILL.md",
-      "computedHash": "65285ecf0cb501577f13ba4e1fcc66e71d9a52c6746f08fc2e9e0502cede2e64"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "client-revisions": {
-      "source": "iart-ai/freelance-motion-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/client-revisions/SKILL.md",
-      "computedHash": "96ec764dde40a372743e06662e49a41c575240613f8e5b4b4ed596513fb91bd7"
+      "source": "iart-ai/freelance-motion-skills",
+      "sourceType": "github"
     },
     "co-marketing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/co-marketing/SKILL.md",
-      "computedHash": "ba18bd98b0442d6931902d3f3629717e6115f733f3c6df7516dc3e4d3ffacb69"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "cold-email": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/cold-email/SKILL.md",
-      "computedHash": "e17b251dcb74c9af3b9e75cfe1fcc6546a5f73f7190d82ff37958bfb1e6ecd44"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "color-motion": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/color-motion/SKILL.md",
-      "computedHash": "7c05f7d35427d5fbe2fd1b5b6c0622252314a049797085fce085085cbf4c3e6e"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "community-marketing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/community-marketing/SKILL.md",
-      "computedHash": "b6427ac5fdcd42df36eb62e368155a453a464144553e9c5e5c1060fd668dc08b"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "competitor-profiling": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/competitor-profiling/SKILL.md",
-      "computedHash": "4b83aa7ece82364731e2949bcbbaf6c22b65582644d05e94d1c85e503bf49a84"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "competitors": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/competitors/SKILL.md",
-      "computedHash": "38efdc0ec5c612ca82c392c026038834da6da078a79e92dd89cd8d3d08f0519b"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "content-strategy": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/content-strategy/SKILL.md",
-      "computedHash": "fb03699eee4099f1f3eaeefaf8c5d7679fa237417624f278a30d23204d6ab1b6"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "conversion-tracking": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/conversion-tracking/SKILL.md",
-      "computedHash": "871990682183c2809f216e9e77f6e1208c0d070bee5ab00b64b68d8541514adb"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "copy-editing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/copy-editing/SKILL.md",
-      "computedHash": "2c98bcf29c1adeac0dc5772a53a97d3b4c0320fd03accfb03a204c84d9a2799b"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "copywriting": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/copywriting/SKILL.md",
-      "computedHash": "fa83931a47fad42131875374585cab98c9fcf2c3299543bb5bae8828cf06ea08"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "countdown-video": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/countdown-video/SKILL.md",
-      "computedHash": "dafb9127ededa76d0df08be73adc46e18d6ec3955153f6ecfd0f928984ce95b2"
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
     },
     "creative-brief": {
-      "source": "iart-ai/freelance-motion-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/creative-brief/SKILL.md",
-      "computedHash": "7baf3d7784420dd4fe049c69bf1517d9c6f312cfa80fa88dabd0760512361230"
+      "source": "iart-ai/freelance-motion-skills",
+      "sourceType": "github"
     },
     "cro": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/cro/SKILL.md",
-      "computedHash": "f1974581536c4c860a0f7da4b663e2520dfc79a065327b576b12013dd62ad45e"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "customer-research": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/customer-research/SKILL.md",
-      "computedHash": "c1820bf42369971b9d5e43c5118bbf50402a7b6731b43cfa61d8fe56e0260da4"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "diagram-animation": {
-      "source": "iart-ai/explainer-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/diagram-animation/SKILL.md",
-      "computedHash": "875808a72e79967c35c1743af1f98d9904d83b5f278e13f248b65d63b7baff2a"
+      "source": "iart-ai/explainer-video-skills",
+      "sourceType": "github"
     },
     "directory-submissions": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/directory-submissions/SKILL.md",
-      "computedHash": "2fecbd48717638d1c3516dc55b0c87707e0cedac99d95105c493327f2d38ee0b"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "docx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/docx/SKILL.md",
-      "computedHash": "59c70107f8eae818bdfca7da685a6e4111aa519638b667775b794cb74987ec47"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "emails": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/emails/SKILL.md",
-      "computedHash": "09d3406cb503e77f70681b79efc51fb7d2bc58dd29e452ee66e0cf5a11e493ce"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "events": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/events/SKILL.md",
-      "computedHash": "f92f21a38255f8e472ef10286036543b53f08501750f01b66236c31a6a357c70"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "explainer-video": {
-      "source": "iart-ai/explainer-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/explainer-video/SKILL.md",
-      "computedHash": "ab433063cdff431ee5d10d6ce8b4d2e1cb4b608fa6637c7d05d08580d1b1b08a"
+      "source": "iart-ai/explainer-video-skills",
+      "sourceType": "github"
     },
     "free-tools": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/free-tools/SKILL.md",
-      "computedHash": "b48e30fb2e941e1212afa6ec8a3130638de783d29a61ac917c6af5e67133047c"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "generative-illustration": {
-      "source": "iart-ai/generative-illustration-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/generative-illustration/SKILL.md",
-      "computedHash": "44b938cb23d71354896a7e5501b6c74aec80bb0add0413a3453c2b619f267c8d"
+      "source": "iart-ai/generative-illustration-skills",
+      "sourceType": "github"
     },
     "glassmorphism": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/glassmorphism/SKILL.md",
-      "computedHash": "c98e77044561fea5e51116156d0ba600a56f9961ed18b498d72504d49aff7882"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "gsap-web": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/gsap-web/SKILL.md",
-      "computedHash": "11585ce3142acae8db34c9d0eb57e03834972f1095643266eb2c41b432564b1d"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "image": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/image/SKILL.md",
-      "computedHash": "1e7b42c51ff5edb5b8861ea18fa98118db74a9a03f464db518b50a5cd06e788d"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "influencer-marketing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/influencer-marketing/SKILL.md",
-      "computedHash": "65d83162f351e934fd045a81a43f10fb1fe77b77d53090daf06855d6e6bffd6f"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "isometric-animation": {
-      "source": "iart-ai/explainer-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/isometric-animation/SKILL.md",
-      "computedHash": "3b7b114f3292526edb8f3da0436e2c722715e3cdc421d329c231fc8afe6f4dc5"
+      "source": "iart-ai/explainer-video-skills",
+      "sourceType": "github"
     },
     "javascript-animation": {
-      "source": "iart-ai/javascript-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/javascript-animation/SKILL.md",
-      "computedHash": "37ca00250a295b54d5bdfcb972dfc697cf5d64e4b217a3a1c59e2c961453b715"
+      "source": "iart-ai/javascript-animation-skills",
+      "sourceType": "github"
     },
     "kinetic-typography": {
-      "source": "iart-ai/kinetic-typography-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/kinetic-typography/SKILL.md",
-      "computedHash": "1a59da2f9bf89dcdd23ac35248f7e40ae1586e670a10408edad8728169dfb415"
+      "source": "iart-ai/kinetic-typography-skills",
+      "sourceType": "github"
     },
     "launch": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/launch/SKILL.md",
-      "computedHash": "b46c65a3d55e1721a2e65bfe4fc6826ecdc1c6846b62ffee4fead2188f556243"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "launch-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/launch-video/SKILL.md",
-      "computedHash": "a55b82d2ca76de5bb80a1217594b11d1bf1ae4485b487bcad7ab256e2f116790"
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
     },
     "lead-magnets": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/lead-magnets/SKILL.md",
-      "computedHash": "807effccc03bff30812ef767e4c7831dd002e4ecf3fb7508504453a891409f22"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "link-building": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/link-building/SKILL.md",
-      "computedHash": "a8e9d0be1316305a8c91d7a58fd80bc329e0223539c4d47fa3a829d53bb61d33"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "logo-animation": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/logo-animation/SKILL.md",
-      "computedHash": "3bba34771ff84fa7e68dc8026e195aab411a82b01091c9427fc8f3c8e48e7d99"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "lottie-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/lottie-animation/SKILL.md",
-      "computedHash": "3b9838145f5af19d03014a5eca9041ae0ba267b77e312332a129f3fe40078f68"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "lower-thirds": {
-      "source": "iart-ai/lower-thirds-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/lower-thirds/SKILL.md",
-      "computedHash": "e72c9b665932bb33b891bdb853685bf7dd23e4b4237c12d5a34f62cfab8d74f6"
+      "source": "iart-ai/lower-thirds-skills",
+      "sourceType": "github"
     },
     "manim": {
-      "source": "iart-ai/manim-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/manim/SKILL.md",
-      "computedHash": "77265df7e909015ebd246ab23fee008b861e1042bb53e1bfc1a6b03a18ff2bd5"
+      "source": "iart-ai/manim-skills",
+      "sourceType": "github"
     },
     "map-animation": {
-      "source": "iart-ai/map-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/map-animation/SKILL.md",
-      "computedHash": "584fdd6a2ba764c37ce13ea384427a2edca27923fc0e982482c28265ac08ed79"
+      "source": "iart-ai/map-animation-skills",
+      "sourceType": "github"
     },
     "marketing-council": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/marketing-council/SKILL.md",
-      "computedHash": "ac7cb3d3b358b5168adb80eea696d00b45183e9d70a8a81309b917ebc911951c"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "marketing-ideas": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/marketing-ideas/SKILL.md",
-      "computedHash": "b69be0d0ed645f8df654223ba5799813e3ddea3369ec37fb597142bcde80bc35"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "marketing-loops": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/marketing-loops/SKILL.md",
-      "computedHash": "05d34516b0c6c1dd3d55f08a01cc93bb59bf0a7fefa24dd666743c017f2627b1"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "marketing-plan": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/marketing-plan/SKILL.md",
-      "computedHash": "f323cf8d7287981072fc1272c21d9f110f1f82b6ffdf8218273b187c23ff4e42"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "marketing-psychology": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/marketing-psychology/SKILL.md",
-      "computedHash": "50d735eb0f5c36f379ed2200f21aeacc9b9ad85667b5d33ec6111857352a1340"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "micro-interaction": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/micro-interaction/SKILL.md",
-      "computedHash": "f236bc97a9f4c0e9c9a045d0b591e3ca6b6b2aeb26e42b661c15211f652ac131"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "motion-art-direction": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/motion-art-direction/SKILL.md",
-      "computedHash": "bcba09b729fd3d99b3b1a388c3aaac655a3771b26dc3e8d077a110dfdd9e1631"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "motion-background": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/motion-background/SKILL.md",
-      "computedHash": "99a576ac6549791b410abbc48a18074fed9e7925cf3ee5392108c59ad9e25fa4"
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
     },
     "motion-pricing": {
-      "source": "iart-ai/freelance-motion-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/motion-pricing/SKILL.md",
-      "computedHash": "1eb6067a1bbc39cf10b0e5a4ee05ad579de84d6ee618b0ad0d346467ce0668c4"
+      "source": "iart-ai/freelance-motion-skills",
+      "sourceType": "github"
     },
     "offers": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/offers/SKILL.md",
-      "computedHash": "cf33eff3e0bc6a527d16f00919f8887be47e9f3dae78a0b382b8e6df8f8081cc"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "onboarding": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/onboarding/SKILL.md",
-      "computedHash": "5606ee5c3f1cde7478febf0c957bf414fb2aa919327b4906009d77ee060d1882"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "page-transition-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/page-transition-animation/SKILL.md",
-      "computedHash": "62e103e2313433e77db26c67fdcae1c425030e1a51d0f5ffc0fb6fdac6d36132"
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
     },
     "particle-system": {
-      "source": "iart-ai/webgl-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/particle-system/SKILL.md",
-      "computedHash": "33e9c87a68ed4591c265cf2b88409ddd7026c7ca9ca3dbdc72113ac5144b5761"
+      "source": "iart-ai/webgl-animation-skills",
+      "sourceType": "github"
     },
     "paywalls": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/paywalls/SKILL.md",
-      "computedHash": "de199e80ba21815b58c319934c0c605b45de8595def7dc478695949378b30aca"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "pdf": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/pdf/SKILL.md",
-      "computedHash": "cfbc539377088ca7e44a813b30c306327385bbd973cd7a721e1743f60837dd62"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "photo-slideshow": {
-      "source": "iart-ai/ecommerce-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/photo-slideshow/SKILL.md",
-      "computedHash": "ec1dc38355073f869c41d6eff2ae3a73323255392b31bcd99e7ff74a61044d55"
+      "source": "iart-ai/ecommerce-video-skills",
+      "sourceType": "github"
     },
     "popups": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/popups/SKILL.md",
-      "computedHash": "2917e676fb79292a0cc25367e7bca504de03aa4c4f96012e185ea5c86d08b768"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "pptx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/pptx/SKILL.md",
-      "computedHash": "82eaf5daede5a1779aa17ccf06597cb209a0c2bd41d3a2f18bd45e0301a387fb"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "presentation-video": {
-      "source": "iart-ai/data-animation-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/presentation-video/SKILL.md",
-      "computedHash": "97e081c072be7e66c0e7d05f96e213fe440cb2a9f19976f31ac4db5539b6c078"
+      "source": "iart-ai/data-animation-skills",
+      "sourceType": "github"
     },
     "pricing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/pricing/SKILL.md",
-      "computedHash": "6fbe2646324fb367e6b854f91de063996485c0b4ef4b98e7ca8b21629e3e967b"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "product-marketing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/product-marketing/SKILL.md",
-      "computedHash": "d051a45340cc15c633c008e5e8896dce61f5746830104f2624e7d20fdf5beb48"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "programmatic-seo": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/programmatic-seo/SKILL.md",
-      "computedHash": "ed160b6c3692ff1d78c4cf2683d79d8960f5b99f479fce507b91ba712061a530"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "promo-video": {
-      "source": "iart-ai/ecommerce-video-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/promo-video/SKILL.md",
-      "computedHash": "c36e454e50ace08d7bb5189ab325af57721c2ecb3f32deddd87afb9f5e704c3d"
+      "source": "iart-ai/ecommerce-video-skills",
+      "sourceType": "github"
     },
     "prospecting": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/prospecting/SKILL.md",
-      "computedHash": "435118084e04534a9d393a69e19e8dd846271ebd1e13d3966b02e8c2e4a72780"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "public-relations": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/public-relations/SKILL.md",
-      "computedHash": "8720522c6aa738b590c05ff15b2db54354f55c7c253d77a3cdec745c44a33beb"
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     },
     "referrals": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/referrals/SKILL.md",
-      "computedHash": "2f2480c93fbf8af8b7e2ca447d7ab18ae76329d3748c0e56906fa9e24add3743"
-    },
-    "remotion-video": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
-      "skillPath": "skills/remotion-video/SKILL.md",
-      "computedHash": "940885087443f4aa5d3baf6edb4ed25edafea2435b52922e120200b4c1af99ba"
-    },
-    "reverse-engineer-marketing": {
       "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/reverse-engineer-marketing/SKILL.md",
-      "computedHash": "e5e900729351ad00e817ea9bd9765e9145377750b60fdddeec9ec50117c2231e"
-    },
-    "revops": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/revops/SKILL.md",
-      "computedHash": "3eadca4c2e49deaccbbbcc11b09ffc31f279ef2c144eedb0bf5240f97f2cc958"
-    },
-    "sales-enablement": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/sales-enablement/SKILL.md",
-      "computedHash": "b1068a9769cf28f6b6bc68220ef080c44bda88b008a5975d81784ad62975c2dc"
-    },
-    "schema": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/schema/SKILL.md",
-      "computedHash": "6809d198493d08931ea1c35ab40d2fca27c6ae63a07a4bc183b75df51243a374"
-    },
-    "seo-audit": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/seo-audit/SKILL.md",
-      "computedHash": "9a94c66cb3098b03037f072b6f561cca75410c6d8611e50646baf9e8a5dabe8f"
-    },
-    "shader-glsl": {
-      "source": "iart-ai/webgl-animation-skills",
-      "sourceType": "github",
-      "skillPath": "skills/shader-glsl/SKILL.md",
-      "computedHash": "09eb08ac1e1a6fe69260fb70d0880adc1ebc62faf7aa304c5c8a49dc43ebfb91"
-    },
-    "short-form-video": {
-      "source": "iart-ai/tiktok-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/short-form-video/SKILL.md",
-      "computedHash": "893ea19615f3199159b9fe94f05e37a5e538e7e0c3af7f77f9f9bed7ff933423"
-    },
-    "shot-composition": {
-      "source": "iart-ai/motion-design-skills",
-      "sourceType": "github",
-      "skillPath": "skills/shot-composition/SKILL.md",
-      "computedHash": "9ff4551d175f951fb443a0680020871eb93c5ae07a0f36a2008ca98e5d0fa324"
-    },
-    "signup": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/signup/SKILL.md",
-      "computedHash": "1b0c42d304bfaa7759fb0bdbe4041ed66305cdf5c3a98859ce0855fca02f5a5f"
-    },
-    "site-architecture": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/site-architecture/SKILL.md",
-      "computedHash": "20ea864cae2d3261fd233dd5175d8aa0b806857447083c175ed9250066efff90"
-    },
-    "sms": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/sms/SKILL.md",
-      "computedHash": "1a49d8a2326f945a3a88fa09e7aeb9049a40a457f3c12629c0278bf4ffe6ce95"
-    },
-    "social": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/social/SKILL.md",
-      "computedHash": "24f96b1f5cdc0645f11342abd115daf81b80698a3a4eaca8862b15cdb22aab98"
-    },
-    "soundtrack": {
-      "source": "iart-ai/javascript-animation-skills",
-      "sourceType": "github",
-      "skillPath": "skills/soundtrack/SKILL.md",
-      "computedHash": "f61f31dba833b00dac585801b12ed0deb6623b6c1d3aa5dbb924db5f58528261"
-    },
-    "svg-animation": {
-      "source": "iart-ai/web-animation-skills",
-      "sourceType": "github",
-      "skillPath": "skills/svg-animation/SKILL.md",
-      "computedHash": "b6902577f093a1cd724052b94e633154cb42020b5001138185982fb4ce230404"
-    },
-    "talking-head": {
-      "source": "iart-ai/talking-head-skills",
-      "sourceType": "github",
-      "skillPath": "skills/talking-head/SKILL.md",
-      "computedHash": "398ec59e5605e588b811100297b89afe3dd881ae80c486d1649e069315e20526"
-    },
-    "talking-head-b-roll": {
-      "source": "iart-ai/b-roll-skills",
-      "sourceType": "github",
-      "skillPath": "skills/talking-head-b-roll/SKILL.md",
-      "computedHash": "cdd511056350a5888ebcfa470e0f0e1e14f14b85f0ff1855bfb6824644328f3f"
-    },
-    "testimonial-video": {
-      "source": "iart-ai/ad-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/testimonial-video/SKILL.md",
-      "computedHash": "0d71fa501ffc13fc979d4d93865785c16741c6b4041ccbb3926eaf0da0f486da"
-    },
-    "text-message-animation": {
-      "source": "iart-ai/text-message-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/text-message-animation/SKILL.md",
-      "computedHash": "753d105c3d28eb1f6fda181de099f7c57f9c2f7449cea1878db184b66783a899"
-    },
-    "threejs-animation": {
-      "source": "iart-ai/webgl-animation-skills",
-      "sourceType": "github",
-      "skillPath": "skills/threejs-animation/SKILL.md",
-      "computedHash": "fc7bf12130f2996a2ab79c17b71381cc5f72581d4b46cc9663927c83b70ffe0e"
-    },
-    "video": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "skillPath": "skills/video/SKILL.md",
-      "computedHash": "674e003eb8189d7081ea5864f68c596c764be9c82b801571bbef809cd302f9a7"
-    },
-    "video-delivery-specs": {
-      "source": "iart-ai/freelance-motion-skills",
-      "sourceType": "github",
-      "skillPath": "skills/video-delivery-specs/SKILL.md",
-      "computedHash": "f71afa0e1e95d06a50b13612eb444f8e7532a260cb591ff4c58714a3ea6bfda9"
-    },
-    "whiteboard-animation": {
-      "source": "iart-ai/explainer-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/whiteboard-animation/SKILL.md",
-      "computedHash": "156ea47bbc08e224e42b9e7ea6a35db1a7e08f36294b862eedded3cee8f84d0c"
-    },
-    "wrapped-video": {
-      "source": "iart-ai/explainer-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/wrapped-video/SKILL.md",
-      "computedHash": "8d658c92da44ea452f2b26318ad9f4f24bbda3462719e011edcbbc8f4a4b5641"
-    },
-    "xlsx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "skillPath": "skills/xlsx/SKILL.md",
-      "computedHash": "f5945e6e76dc7c178375e5cdf3140959b30cbcd4570ec3dc62296812259fc38d"
-    },
-    "youtube-intro-outro": {
-      "source": "iart-ai/youtube-video-skills",
-      "sourceType": "github",
-      "skillPath": "skills/youtube-intro-outro/SKILL.md",
-      "computedHash": "048d7190bcd6ec26f8700328ee3b59c1d56856e4e5fe9a3b85c7e12e15e3a9fa"
+      "sourceType": "github"
     },
     "remotion-best-practices": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-best-practices/SKILL.md",
-      "computedHash": "e5ca100fe59e22be63a8504c6dbf7952d5cce8fba4c6fa3eb3e105b3f31c6765"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-captions": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-captions/SKILL.md",
-      "computedHash": "04b16789eeb6e74418af19b2381ee5aa76f115a914a5f38458c211e4b089b245"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-create": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-create/SKILL.md",
-      "computedHash": "7ddacd4f6b3e8d20403d70fab6cf71993c4a57ea00a97f84c719d518577ae4c3"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-docs": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-docs/SKILL.md",
-      "computedHash": "a6b5e4d744e2a90fa7c923b95e32f6e601d0b30d41f99b4c58c8ba08765a9e99"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-elements": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-elements/SKILL.md",
-      "computedHash": "ec841ae440444be35b6b27a3bb85fc36bc44adaa8c4978a1090391459e862ba2"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-interactivity": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-interactivity/SKILL.md",
-      "computedHash": "97796fd64a2aadba421f93cca89fd9d4a60296b76ae34bba9eb4026b5d32e6c7"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-license": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-license/SKILL.md",
-      "computedHash": "40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-maps": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-maps/SKILL.md",
-      "computedHash": "6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-markup": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-markup/SKILL.md",
-      "computedHash": "3e492254e6114d954faf14d65e08e86088f7bf29952241fbfff84543e32ae67d"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-multimedia": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-multimedia/SKILL.md",
-      "computedHash": "64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-render": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-render/SKILL.md",
-      "computedHash": "22ebba4643e55a3b7712304ba8588e21dbd659c674a2c0af29f122d80b3fd7ef"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-saas": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-saas/SKILL.md",
-      "computedHash": "b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-studio": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-studio/SKILL.md",
-      "computedHash": "6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
     },
     "remotion-upgrade": {
-      "source": "remotion-dev/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/remotion-upgrade/SKILL.md",
-      "computedHash": "a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25"
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-video": {
+      "computedHash": "",
+      "skillPath": "skills/remotion-video/SKILL.md",
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
+    },
+    "reverse-engineer-marketing": {
+      "computedHash": "",
+      "skillPath": "skills/reverse-engineer-marketing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "revops": {
+      "computedHash": "",
+      "skillPath": "skills/revops/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "sales-enablement": {
+      "computedHash": "",
+      "skillPath": "skills/sales-enablement/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "schema": {
+      "computedHash": "",
+      "skillPath": "skills/schema/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "seo-audit": {
+      "computedHash": "",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "shader-glsl": {
+      "computedHash": "",
+      "skillPath": "skills/shader-glsl/SKILL.md",
+      "source": "iart-ai/webgl-animation-skills",
+      "sourceType": "github"
+    },
+    "short-form-video": {
+      "computedHash": "",
+      "skillPath": "skills/short-form-video/SKILL.md",
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
+    },
+    "shot-composition": {
+      "computedHash": "",
+      "skillPath": "skills/shot-composition/SKILL.md",
+      "source": "iart-ai/motion-design-skills",
+      "sourceType": "github"
+    },
+    "signup": {
+      "computedHash": "",
+      "skillPath": "skills/signup/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "site-architecture": {
+      "computedHash": "",
+      "skillPath": "skills/site-architecture/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "sms": {
+      "computedHash": "",
+      "skillPath": "skills/sms/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "social": {
+      "computedHash": "",
+      "skillPath": "skills/social/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "soundtrack": {
+      "computedHash": "",
+      "skillPath": "skills/soundtrack/SKILL.md",
+      "source": "iart-ai/javascript-animation-skills",
+      "sourceType": "github"
+    },
+    "svg-animation": {
+      "computedHash": "",
+      "skillPath": "skills/svg-animation/SKILL.md",
+      "source": "iart-ai/web-animation-skills",
+      "sourceType": "github"
+    },
+    "talking-head": {
+      "computedHash": "",
+      "skillPath": "skills/talking-head/SKILL.md",
+      "source": "iart-ai/talking-head-skills",
+      "sourceType": "github"
+    },
+    "talking-head-b-roll": {
+      "computedHash": "",
+      "skillPath": "skills/talking-head-b-roll/SKILL.md",
+      "source": "iart-ai/b-roll-skills",
+      "sourceType": "github"
+    },
+    "testimonial-video": {
+      "computedHash": "",
+      "skillPath": "skills/testimonial-video/SKILL.md",
+      "source": "iart-ai/ad-video-skills",
+      "sourceType": "github"
+    },
+    "text-message-animation": {
+      "computedHash": "",
+      "skillPath": "skills/text-message-animation/SKILL.md",
+      "source": "iart-ai/text-message-video-skills",
+      "sourceType": "github"
+    },
+    "threejs-animation": {
+      "computedHash": "",
+      "skillPath": "skills/threejs-animation/SKILL.md",
+      "source": "iart-ai/webgl-animation-skills",
+      "sourceType": "github"
+    },
+    "video": {
+      "computedHash": "",
+      "skillPath": "skills/video/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "video-delivery-specs": {
+      "computedHash": "",
+      "skillPath": "skills/video-delivery-specs/SKILL.md",
+      "source": "iart-ai/freelance-motion-skills",
+      "sourceType": "github"
+    },
+    "whiteboard-animation": {
+      "computedHash": "",
+      "skillPath": "skills/whiteboard-animation/SKILL.md",
+      "source": "iart-ai/explainer-video-skills",
+      "sourceType": "github"
+    },
+    "wrapped-video": {
+      "computedHash": "",
+      "skillPath": "skills/wrapped-video/SKILL.md",
+      "source": "iart-ai/explainer-video-skills",
+      "sourceType": "github"
+    },
+    "xlsx": {
+      "computedHash": "",
+      "skillPath": "skills/xlsx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "youtube-intro-outro": {
+      "computedHash": "",
+      "skillPath": "skills/youtube-intro-outro/SKILL.md",
+      "source": "iart-ai/youtube-video-skills",
+      "sourceType": "github"
+    },
+    "yt-hook": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "5faaa841af86d195a54e929ce52a90e93b0fb44a1a36f7993856b155a3417d04",
+      "skillPath": "skills/yt-hook/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-human": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "b5cd1cfa6d7fac250783b1e51ff93e60ba5d9fe5f11033ba05db760da52a0088",
+      "skillPath": "skills/yt-human/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-ideas": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "e3e0a3f9e0ab03608fb662c5499a3c8fbb29bfdabe8d68e398623d9df3032342",
+      "skillPath": "skills/yt-ideas/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-plan": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "286313cdc972579a9de32303919eead8c8faf0ea4fa9b3a4fcea3cee2124d1c4",
+      "skillPath": "skills/yt-plan/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-reply": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "edce2a1253290ebc9fbc30c59e17d9fca0c3d3ea8192c67e516e8f4fb0decf11",
+      "skillPath": "skills/yt-reply/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-retention": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "ccf522d6abd9b8634c3173c6781748cdc87151b3dc220ea3e009429d9e8080a8",
+      "skillPath": "skills/yt-retention/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-script": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "25df966adffa7908c9fe7be0ed5f471ce8dcd1b5ba32f71e24054041942a9ff7",
+      "skillPath": "skills/yt-script/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-seo": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "3857cd45aeb433d8865e7b99a7c8467b359fa65b75db83f96ed4599e35793ac5",
+      "skillPath": "skills/yt-seo/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-shorts": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "719ce64895b11b91d11ce11783cec50ab6494c36d36e6f265af89c43ea2aa243",
+      "skillPath": "skills/yt-shorts/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-stats": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "929ba44d9ed9399cd08d3ccf4ac2c658467c25ef7edb327f75a5210345b8655d",
+      "skillPath": "skills/yt-stats/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-thumb": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "345ceb3c24641062220b487e2fa35cb6e7ebbc1ab9a8424b06c90afd3ad6e851",
+      "skillPath": "skills/yt-thumb/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-title": {
+      "commit": "81ff0e012a2375c3edb882eb546e4f2f8bd9b289",
+      "computedHash": "3c5963259a7cffa4ccf0ef7a712c0a150b4086f6ec8af626adb3c24d2474b5a9",
+      "skillPath": "skills/yt-title/SKILL.md",
+      "source": "pedrambuilds/youtube-agent-skill",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

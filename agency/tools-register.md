@@ -10,6 +10,7 @@ approved by the owner before use (CLAUDE.md S6). Never write keys here.
 | Python 3 (stdlib) | Scripts | Free | — | In use | Preinstalled in cloud sessions |
 | Playwright + Chromium | Website screenshots/QA | Free | — | Available in cloud sessions | Preinstalled; not added as a dependency |
 | Remotion Agent Skills (remotion-dev/skills) | 14 official skills for code-made videos (`remotion-best-practices` and others) | Free skills; Remotion itself free for individuals and companies of up to 3 people (UNVERIFIED: check remotion.dev/license) | — | Installed 2026-12-09 | Third-party, see skills-lock.json; do not edit |
+| YouTube agent skills (pedrambuilds/youtube-agent-skill) | 12 `yt-*` skills: scripts, hooks, titles, thumbnails, Shorts, SEO, comment replies, retention, ideas, stats, upload plan, humanizer | Free, MIT; no account or API key | — | Installed 2026-12-15 | Third-party, see skills-lock.json; do not edit. `yt-thumb`/`yt-shorts` need ffmpeg. `yt-reply`, `yt-retention`, `yt-stats`, `yt-plan` need the Claude in Chrome connector (not connected). Replies post only with approval (S2) |
 | GitHub Actions | Automated checks | Free tier minutes | Owner | Configured, see docs/STATUS.md | |
 | Google Search Console | SEO data | Free | Client | Not connected | Owner exports data manually |
 | Google Business Profile | Local SEO | Free | Client | Not connected | |
