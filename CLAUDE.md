@@ -76,8 +76,9 @@ UI/UX Pro Max (`ui-ux-pro-max`, `design`, `brand`, `design-system`, `ui-styling`
 Motion Skills (54 skills for motion graphics and video, e.g. `gsap-web`, `logo-animation`,
 `short-form-video`, `remotion-video`, `kinetic-typography`). It also holds the 12 `yt-*` YouTube skills (pedrambuilds/youtube-agent-skill: `yt-script`,
 `yt-title`, `yt-thumb`, `yt-shorts`, `yt-seo`, `yt-reply` and others). They save the voice, channel and
-retention notes in `~/.claude/youtube/`, which is lost when a cloud session ends; posting a
-`yt-reply` draft is outbound (S2). Video skills need ffmpeg and,
+retention notes in `~/.claude/youtube/`, which is lost when a cloud session ends. The owner's
+channel (Think with Ramen) keeps them in `agency/social/youtube/`: before using a `yt-*` skill, link
+them as shown in that folder's README. Posting a `yt-reply` draft is outbound (S2). Video skills need ffmpeg and,
 for some, Remotion/Manim installed at use time (ask first, S6); `talking-head` and the
 ElevenLabs transcription option in `talking-head-b-roll` use **paid** APIs (S6) and S10 applies.
 Our own skills are prefixed `ryomen-`. **Do not edit third-party skills** — they get
