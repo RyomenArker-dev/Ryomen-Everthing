@@ -74,7 +74,13 @@ marketing skills (e.g. `copywriting`, `seo-audit`, `social`, `pricing`, `prospec
 UI/UX Pro Max (`ui-ux-pro-max`, `design`, `brand`, `design-system`, `ui-styling`, `slides`,
 `banner-design`), Anthropic document skills (`docx`, `pdf`, `pptx`, `xlsx`) and iart-ai
 Motion Skills (54 skills for motion graphics and video, e.g. `gsap-web`, `logo-animation`,
-`short-form-video`, `remotion-video`, `kinetic-typography`). Video skills need ffmpeg and,
+`short-form-video`, `remotion-video`, `kinetic-typography`). Footage-editing skills (MIT, local,
+no cloud): `ffmpeg-skill` (kajisho5 — 40+ local FFmpeg tools: cut, silence removal, multicam,
+scenes, stabilise, colour, loudness, platform checks) and 12 from iamaanahmad/agents-video-editing-skills
+(`video-editing-router` as the entry point, `ffmpeg-essentials`, `captions-subtitles`,
+`audio-mixing`, `video-qa`, `vertical-shorts`, `platform-export`, `video-planning`,
+`demucs-stem-separation`, `moviepy-python-video`, `rembg-background-cutouts`, `thumbnails`).
+Some need free pip packages at use time (faster-whisper, demucs, rembg, moviepy — ask first). Video skills need ffmpeg and,
 for some, Remotion/Manim installed at use time (ask first, S6); `talking-head` and the
 ElevenLabs transcription option in `talking-head-b-roll` use **paid** APIs (S6) and S10 applies.
 Our own skills are prefixed `ryomen-`. **Do not edit third-party skills** — they get
