@@ -80,7 +80,11 @@ scenes, stabilise, colour, loudness, platform checks) and 12 from iamaanahmad/ag
 (`video-editing-router` as the entry point, `ffmpeg-essentials`, `captions-subtitles`,
 `audio-mixing`, `video-qa`, `vertical-shorts`, `platform-export`, `video-planning`,
 `demucs-stem-separation`, `moviepy-python-video`, `rembg-background-cutouts`, `thumbnails`).
-Some need free pip packages at use time (faster-whisper, demucs, rembg, moviepy — ask first). Video skills need ffmpeg and,
+Some need free pip packages at use time (faster-whisper, demucs, rembg, moviepy — ask first).
+Huashu skills (alchaincyf, MIT): `huashu-art-motion` (35 code-drawn art styles, 9 explainer
+grammars; needs uv + ffmpeg + Playwright — use the pre-installed Chromium, don't reinstall; its
+Volcano/ByteDance voice-clone option is **paid** — S6 and S10 apply) and `huashu-motion` (launch
+films as HTML+GSAP code; its `om` CLI is fetched with `npx huashu-motion` at use time — ask first). Video skills need ffmpeg and,
 for some, Remotion/Manim installed at use time (ask first, S6); `talking-head` and the
 ElevenLabs transcription option in `talking-head-b-roll` use **paid** APIs (S6) and S10 applies.
 Our own skills are prefixed `ryomen-`. **Do not edit third-party skills** — they get

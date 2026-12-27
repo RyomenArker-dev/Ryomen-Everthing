@@ -301,6 +301,18 @@
       "skillPath": "skills/gsap-web/SKILL.md",
       "computedHash": "11585ce3142acae8db34c9d0eb57e03834972f1095643266eb2c41b432564b1d"
     },
+    "huashu-art-motion": {
+      "source": "alchaincyf/huashu-art-motion",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "645df128fe2dd9b6793d14c5643dc686611808a7e85dc4b8dc03b365d6abbc9b"
+    },
+    "huashu-motion": {
+      "source": "alchaincyf/huashu-motion",
+      "sourceType": "github",
+      "skillPath": "skills/huashu-motion/SKILL.md",
+      "computedHash": "0c6aadce62231f108507ad595460ea863364ad7f83b94ffd0433dbffac173561"
+    },
     "image": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
