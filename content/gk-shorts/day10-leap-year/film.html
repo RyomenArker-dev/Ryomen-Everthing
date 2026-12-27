@@ -211,5 +211,5 @@ window.render=function(t){const s=S;const w=wt;
   const pos=vlerp([4,32,lerp(270,235,pin)],[-12,30,285],eio(back));const lk=vlerp([0,10,0],[0,10,0],eio(back));camSet(pos,lk);
   if(lt<.3)flash=(1-lt/.3)*.4;
  }
- FLASH.style.opacity=flash;updText(t);renderer.render(scene,cam)};
+ FLASH.style.opacity=flash;updText(t);renderer.render(scene,cam)};window.__cam=cam;window.__draw=()=>renderer.render(scene,cam);
 </script></body></html>
