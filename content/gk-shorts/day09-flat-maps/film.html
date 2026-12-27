@@ -1,0 +1,172 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Serif;src:url(fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:SerifI;src:url(fonts/InstrumentSerif-Italic.ttf)}
+@font-face{font-family:IT;src:url(fonts/it.ttf);font-weight:100 900}
+html,body{margin:0;background:#000}canvas{display:block}
+</style>
+<script src="js/d3-array.min.js"></script><script src="js/d3-geo.min.js"></script><script src="js/topojson-client.min.js"></script>
+</head><body><canvas id="c" width="1080" height="1920"></canvas><script>
+// Day 09 — Why Flat Maps Distort Countries. Vintage-atlas style. window.render(t) draws frame at time t (s).
+const W=1080,H=1920,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const INK='#4A2E12',INK2='rgba(74,46,18,.38)',LAND='#E8D2A0',HL='#B04828',HL2='#C9822E',PAPER='#EEDDB5';
+const AF=new Set([12,24,72,108,120,132,140,148,174,178,180,204,226,231,232,262,266,270,288,324,384,404,426,430,434,450,454,466,478,480,504,508,516,562,566,624,646,678,686,694,706,710,716,728,729,732,748,768,788,800,818,834,854,894]);
+const T=window.TIMING; // {starts:[...], total}
+const S=T.starts, B=i=>S[i];
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), lerp=(a,b,u)=>a+(b-a)*u;
+const ease=u=>{u=cl(u);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}, eout=u=>1-Math.pow(1-cl(u),3);
+const R=Math.PI/180;
+let G;
+// ---------- parchment background (precomputed) ----------
+const bg=document.createElement('canvas');bg.width=W;bg.height=H;
+(function(){const c=bg.getContext('2d');let sd=11;const rnd=()=>{sd=(sd*16807)%2147483647;return (sd-1)/2147483646};
+ const g=c.createRadialGradient(W/2,H*0.45,150,W/2,H/2,1250);g.addColorStop(0,'#F1E2BE');g.addColorStop(.7,'#E2C88F');g.addColorStop(1,'#BE9A5E');c.fillStyle=g;c.fillRect(0,0,W,H);
+ for(let i=0;i<55;i++){c.fillStyle=`rgba(120,80,30,${rnd()*.05})`;c.beginPath();c.arc(rnd()*W,rnd()*H,30+rnd()*200,0,7);c.fill()}
+ for(let i=0;i<5000;i++){c.fillStyle=`rgba(90,55,20,${rnd()*.08})`;c.fillRect(rnd()*W,rnd()*H,1+rnd()*2,1+rnd()*2)}
+ for(let i=0;i<220;i++){c.strokeStyle=`rgba(120,80,30,${rnd()*.05})`;c.lineWidth=1;c.beginPath();const y=rnd()*H;c.moveTo(0,y);c.bezierCurveTo(W/3,y+rnd()*30-15,2*W/3,y+rnd()*30-15,W,y+rnd()*20-10);c.stroke()}
+})();
+// ---------- generic polygon drawing with an arbitrary point function ----------
+function rings(f){const g=f.geometry||f;return g.type==='Polygon'?[g.coordinates]:g.coordinates}
+function polyPath(f,fn,minA){ctx.beginPath();for(const poly of rings(f)){for(const ring of poly){if(minA&&ring.length<minA)continue;ring.forEach((p,i)=>{const q=fn(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath()}}}
+// Mercator in "map units" (radians), then camera
+const mercY=phi=>Math.log(Math.tan(Math.PI/4+cl(phi,-84,84)*R/2));
+let CAM={x:0,y:0.35,k:170}; // center lon/lat-ish in merc units (x=rad lon, y=merc y), k px per radian
+const toS=(x,y)=>[W/2+(x-CAM.x)*CAM.k, H*0.52-(y-CAM.y)*CAM.k];
+const merc=p=>toS(p[0]*R,mercY(p[1]));
+// equal-area (Lambert azimuthal) placed at screen point c with scale k (same k ⇒ same area as Mercator at equator)
+function eqA(lon0,lat0){const pr=d3.geoAzimuthalEqualArea().rotate([-lon0,-lat0]).scale(1).translate([0,0]);return p=>pr(p)}
+function mapGrid(alpha){ctx.save();ctx.strokeStyle=`rgba(74,46,18,${.28*alpha})`;ctx.lineWidth=1.4;ctx.beginPath();
+ for(let lon=-180;lon<=180;lon+=15){const a=merc([lon,-84]),b=merc([lon,84]);ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1])}
+ for(let lat=-75;lat<=75;lat+=15){const a=merc([-180,lat]),b=merc([180,lat]);ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1])}ctx.stroke();
+ ctx.strokeStyle=`rgba(74,46,18,${.5*alpha})`;ctx.lineWidth=2.2;ctx.setLineDash([10,8]);ctx.beginPath();const e1=merc([-180,0]),e2=merc([180,0]);ctx.moveTo(e1[0],e1[1]);ctx.lineTo(e2[0],e2[1]);ctx.stroke();ctx.setLineDash([]);ctx.restore()}
+function world(alpha=1,hl=1,skipHL=false){
+ ctx.save();ctx.globalAlpha=alpha;mapGrid(1);
+ // coastline ripples
+ for(const f of G.land){for(let k=3;k>=1;k--){ctx.strokeStyle=`rgba(74,46,18,${.07*k})`;ctx.lineWidth=k*5;polyPath(f,merc,6);ctx.stroke()}}
+ for(const f of G.fc){ctx.fillStyle=LAND;polyPath(f,merc,4);ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=1.5;ctx.stroke()}
+ if(!skipHL&&hl>0){ctx.globalAlpha=alpha*hl;ctx.fillStyle='rgba(176,72,40,.78)';polyPath(G.gl,merc);ctx.fill();polyPath(G.af,merc);ctx.fill();
+  ctx.strokeStyle=INK;ctx.lineWidth=2.4;polyPath(G.gl,merc);ctx.stroke();polyPath(G.af,merc);ctx.stroke()}
+ ctx.restore()}
+function label(txt,x,y,size=46,a=1,col=INK){ctx.save();ctx.globalAlpha=a;ctx.font=`${size}px SerifI`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='rgba(241,226,190,.8)';ctx.lineWidth=8;ctx.strokeStyle='rgba(241,226,190,.85)';ctx.strokeText(txt,x,y);ctx.fillStyle=col;ctx.fillText(txt,x,y);ctx.restore()}
+// cartouche headline (top, away from Shorts UI)
+function cartouche(txt,a,y=300,size=128){if(a<=0)return;ctx.save();ctx.globalAlpha=cl(a);ctx.translate(W/2,y+(1-eout(a))*-30);ctx.font=`${size}px SerifI`;const w=Math.max(560,ctx.measureText(txt).width+150);
+ ctx.shadowColor='rgba(60,35,10,.35)';ctx.shadowBlur=24;ctx.shadowOffsetY=10;ctx.fillStyle='#F3E6C6';ctx.strokeStyle=INK;ctx.lineWidth=4;
+ ctx.beginPath();ctx.moveTo(-w/2,-95);ctx.quadraticCurveTo(-w/2-45,0,-w/2,95);ctx.lineTo(w/2,95);ctx.quadraticCurveTo(w/2+45,0,w/2,-95);ctx.closePath();ctx.fill();ctx.shadowColor='transparent';ctx.stroke();
+ ctx.lineWidth=1.5;ctx.strokeRect(-w/2+28,-75,w-56,150);ctx.fillStyle='#3B2610';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,0,8);ctx.restore()}
+function compass(x,y,s,rot,a=1){ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);ctx.rotate(rot);for(let i=0;i<8;i++){ctx.rotate(Math.PI/4);ctx.fillStyle=i%2?LAND:INK;ctx.beginPath();ctx.moveTo(0,-(i%2?60:110));ctx.lineTo(14,0);ctx.lineTo(-14,0);ctx.closePath();ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=2;ctx.stroke()}ctx.beginPath();ctx.arc(0,0,72,0,7);ctx.stroke();ctx.rotate(-rot);ctx.fillStyle=INK;ctx.font='36px Serif';ctx.textAlign='center';ctx.fillText('N',0,-122);ctx.restore()}
+function magnifier(cx,cy,r,a,zoom){if(a<=0)return;ctx.save();ctx.globalAlpha=a;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.save();ctx.clip();ctx.drawImage(bg,0,0);
+ const save=CAM;const gc=merc([-41,72]);CAM={x:save.x+(gc[0]-cx)/save.k*0+((-41*R)-save.x)*(1-1/zoom)*0,y:save.y,k:save.k};
+ // render zoomed world around Greenland
+ const wx=-41*R,wy=mercY(72);CAM={x:wx-(cx-W/2)/(save.k*zoom),y:wy+(cy-H*0.52)/(save.k*zoom),k:save.k*zoom};world(1,1);CAM=save;ctx.restore();
+ ctx.strokeStyle='#3B2610';ctx.lineWidth=16;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.stroke();ctx.lineWidth=28;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(cx+r*.72,cy+r*.72);ctx.lineTo(cx+r*1.35,cy+r*1.35);ctx.stroke();
+ ctx.strokeStyle='rgba(255,255,255,.25)';ctx.lineWidth=8;ctx.beginPath();ctx.arc(cx,cy,r-22,-2.6,-1.9);ctx.stroke();ctx.restore()}
+// ---------- SCENES ----------
+const CAM0={x:-15*R,y:1.22,k:320};
+function scOpening(t,a){ // t local; slow drift
+ const u=t; CAM={x:CAM0.x+Math.sin(u*.25)*0.01,y:CAM0.y,k:CAM0.k*(1+0.004*u)};
+ ctx.drawImage(bg,0,0);world(1,1);
+ const g=merc([-41,74]);
+ label('Greenland',merc([-41,73])[0],merc([-41,73])[1],58,a.lab,'#FFF4DC');label('Africa',merc([20,4])[0],merc([20,4])[1],68,a.lab,'#FFF4DC');
+ compass(960,1650,.6,Math.sin(u*.4)*.06,1);
+ cartouche('Same size?',a.head);
+}
+// scene 2: lift Greenland & Africa off the map to true-area side by side
+function scCompare(t,u){ // u 0..1 morph progress
+ CAM={...CAM0};ctx.drawImage(bg,0,0);world(lerp(1,.35,ease(u*2)),0);
+ const k=CAM0.k; const gA=eqA(-41,72),aA=eqA(18,2);
+ const gTo=[300,1020],aTo=[690,1120];
+ const m=ease(u);
+ const fnG=p=>{const s=merc(p),e=gA(p);return [lerp(s[0],gTo[0]+e[0]*k*1.0,m),lerp(s[1],gTo[1]+e[1]*k*1.0,m)]};
+ const fnA=p=>{const s=merc(p),e=aA(p);return [lerp(s[0],aTo[0]+e[0]*k*1.0,m),lerp(s[1],aTo[1]+e[1]*k*1.0,m)]};
+ // scale up both by same factor for readability once compared
+ const z=lerp(1,1.3,ease((u-.55)/.45));const cx=W/2,cy=1080;
+ const Z=f=>p=>{const q=f(p);return [cx+(q[0]-cx)*z,cy+(q[1]-cy)*z]};
+ for(const [f,fn,c] of [[G.af,Z(fnA),HL2],[G.gl,Z(fnG),HL]]){ctx.save();ctx.shadowColor='rgba(60,35,10,.35)';ctx.shadowBlur=30*m;ctx.shadowOffsetY=16*m;ctx.fillStyle=c;polyPath(f,fn,4);ctx.fill();ctx.restore();ctx.strokeStyle=INK;ctx.lineWidth=2.6;polyPath(f,fn,4);ctx.stroke()}
+ const la=cl((u-.8)/.2);
+ label('Greenland',cx+(gTo[0]-cx)*z,cy+(gTo[1]-cy)*z-200,58,la);label('Africa',cx+(aTo[0]-cx)*z,cy+(aTo[1]-cy)*z,76,la,'#FFF4DC');label('14× bigger',cx+(aTo[0]-cx)*z,cy+(aTo[1]-cy)*z+90,60,la,'#3B2610');
+}
+// scene 3: orange peel flattened → cracks
+function orange(cx,cy,r,rot){ctx.save();const g=ctx.createRadialGradient(cx-r*.35,cy-r*.4,r*.1,cx,cy,r);g.addColorStop(0,'#F3B25A');g.addColorStop(.7,'#D9822B');g.addColorStop(1,'#A85A1C');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.fill();
+ ctx.save();ctx.clip();let sd=5;const rn=()=>{sd=(sd*16807)%2147483647;return (sd-1)/2147483646};for(let i=0;i<900;i++){const a=rn()*7,d=Math.sqrt(rn())*r;ctx.fillStyle=`rgba(120,60,10,${.18*rn()})`;ctx.beginPath();ctx.arc(cx+Math.cos(a)*d,cy+Math.sin(a)*d,1.5+rn()*2.5,0,7);ctx.fill()}
+ // meridian lines (ink) rotating
+ ctx.strokeStyle='rgba(74,46,18,.55)';ctx.lineWidth=3;for(let i=0;i<8;i++){const ph=rot+i*Math.PI/4;const s=Math.cos(ph);if(Math.sin(ph)<0)continue;ctx.beginPath();ctx.ellipse(cx,cy,Math.abs(r*Math.sin(ph-Math.PI/2)),r,0,0,7);ctx.stroke()}
+ ctx.beginPath();ctx.moveTo(cx-r,cy);ctx.lineTo(cx+r,cy);ctx.stroke();ctx.restore();ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.stroke();
+ ctx.fillStyle='#5E7A2E';ctx.beginPath();ctx.ellipse(cx+12,cy-r-6,34,14,-.4,0,7);ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=3;ctx.stroke();ctx.restore()}
+function gore(cx,cy,w,h,flat,crack,col){ // a peel segment: lens shape; flatten widens the middle & adds cracks
+ ctx.save();ctx.fillStyle=col;ctx.strokeStyle=INK;ctx.lineWidth=4;ctx.beginPath();const bw=w*(1+flat*.15);ctx.moveTo(cx,cy-h/2);ctx.bezierCurveTo(cx+bw*.7,cy-h*.3,cx+bw*.7,cy+h*.3,cx,cy+h/2);ctx.bezierCurveTo(cx-bw*.7,cy+h*.3,cx-bw*.7,cy-h*.3,cx,cy-h/2);ctx.fill();ctx.stroke();
+ if(crack>0){ctx.strokeStyle=INK;ctx.lineWidth=3;for(const s of [-1,1])for(let j=0;j<3;j++){const yy=cy+(j-1)*h*.22;const L=w*.32*crack;ctx.beginPath();ctx.moveTo(cx+s*bw*.5,yy);ctx.lineTo(cx+s*(bw*.5-L*.5),yy+8);ctx.lineTo(cx+s*(bw*.5-L),yy-4);ctx.stroke()}}
+ ctx.restore()}
+function scOrange(t,u){ // u 0..1 over the beat
+ ctx.drawImage(bg,0,0);const cx=W/2,cy=1080;
+ const pe=ease((u-.2)/.45); // peel progress
+ if(pe<=0){orange(cx,cy,300,t*1.2);compass(880,1600,.7,0,.6);return}
+ // peel opens into 8 gores laid flat, fanning; gaps between = what tearing would be
+ const n=8;const fl=cl((u-.55)/.35);
+ ctx.globalAlpha=1-cl(pe*3);orange(cx,cy,300*(1-pe*.2),t*1.2);ctx.globalAlpha=1;
+ for(let i=0;i<n;i++){const ang=lerp(0,(i-(n-1)/2)*0.0,pe);const gx=lerp(cx,cx+(i-(n-1)/2)*112,pe);const gw=lerp(40,120,pe)*(1+fl*.25);const gh=lerp(600,640,pe);
+  gore(gx,cy,gw,gh,fl,fl,i%2?'#D9822B':'#E39237')}
+ // red marks on cracks
+ if(fl>0.3){ctx.save();ctx.globalAlpha=cl((fl-.3)/.4);ctx.strokeStyle=HL;ctx.lineWidth=6;ctx.setLineDash([16,12]);ctx.beginPath();ctx.ellipse(cx,cy-260,430,70,0,0,7);ctx.stroke();ctx.beginPath();ctx.ellipse(cx,cy+260,430,70,0,0,7);ctx.stroke();ctx.restore()}
+ label('Can you?',cx,1520,96,cl((u-.75)/.15));
+}
+// scene 4: globe → flat (orthographic spin, then equirect → Mercator with Tissot circles)
+const tissot=[];for(let lat=-60;lat<=75;lat+=15)for(let lon=-165;lon<=180;lon+=30)tissot.push(d3.geoCircle().center([lon,lat]).radius(3.6)());
+function scGlobe(t,u,phase){ // phase 0..1 = globe, then flatten
+ ctx.drawImage(bg,0,0);
+ if(phase<1){const r=lerp(420,440,u),pr=d3.geoOrthographic().rotate([t*22-30,-15]).scale(r).translate([W/2,1060]).clipAngle(90),pa=d3.geoPath(pr,ctx);
+  ctx.fillStyle='#E9D9B0';ctx.beginPath();pa({type:'Sphere'});ctx.fill();ctx.strokeStyle='rgba(74,46,18,.3)';ctx.lineWidth=1.4;ctx.beginPath();pa(d3.geoGraticule10());ctx.stroke();
+  for(const f of G.fc){ctx.fillStyle=LAND;ctx.beginPath();pa(f);ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=1.3;ctx.stroke()}
+  ctx.fillStyle='rgba(176,72,40,.8)';ctx.beginPath();pa(G.gl);pa(G.af);ctx.fill();
+  ctx.fillStyle='rgba(176,72,40,.55)';ctx.strokeStyle=HL;ctx.lineWidth=2;for(const c of tissot){ctx.beginPath();pa(c);ctx.fill();ctx.stroke()}
+  const sh=ctx.createRadialGradient(W/2-150,900,60,W/2,1060,r);sh.addColorStop(0,'rgba(255,250,230,.25)');sh.addColorStop(.75,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(60,35,10,.35)');ctx.fillStyle=sh;ctx.beginPath();ctx.arc(W/2,1060,r,0,7);ctx.fill();
+  ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();pa({type:'Sphere'});ctx.stroke();return}
+ // flat: m = 0 plate carrée → 1 Mercator (vertical stretch grows toward poles)
+ const m=ease(u);const k=380;const yOf=lat=>{const la=cl(lat,-80,80);return lerp(la*R,mercY(la),m)};
+ const P=p=>[W/2+(p[0]+5)*R*k,1080-yOf(p[1])*k];
+ ctx.save();ctx.strokeStyle='rgba(74,46,18,.3)';ctx.lineWidth=1.4;ctx.beginPath();for(let lat=-75;lat<=75;lat+=15){const a=P([-180,lat]),b=P([180,lat]);ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1])}for(let lon=-180;lon<=180;lon+=15){const a=P([lon,-80]),b=P([lon,80]);ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1])}ctx.stroke();ctx.restore();
+ for(const f of G.fc){ctx.fillStyle=LAND;polyPath(f,P,4);ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=1.3;ctx.stroke()}
+ ctx.fillStyle='rgba(176,72,40,.8)';polyPath(G.gl,P);ctx.fill();polyPath(G.af,P);ctx.fill();
+ ctx.fillStyle='rgba(176,72,40,.55)';ctx.strokeStyle=HL;ctx.lineWidth=2;for(const c of tissot){polyPath(c,P);ctx.fill();ctx.stroke()}
+ // latitude side ticks showing stretch
+ ctx.fillStyle=INK;ctx.font='30px Serif';ctx.textAlign='left';for(const lat of [0,30,60,75]){const q=P([-178,lat]);label(lat+'°',60,q[1],40,1)}
+}
+// scene 5: true-size Greenland slides from pole to beside Africa
+function scTrue(t,u){CAM={...CAM0};ctx.drawImage(bg,0,0);world(1,0);
+ ctx.fillStyle='rgba(176,72,40,.25)';polyPath(G.gl,merc);ctx.fill();ctx.setLineDash([10,8]);ctx.strokeStyle=HL;ctx.lineWidth=3;ctx.stroke();ctx.setLineDash([]);
+ ctx.fillStyle='rgba(201,130,46,.85)';polyPath(G.af,merc);ctx.fill();ctx.strokeStyle=INK;ctx.lineWidth=2.4;ctx.stroke();
+ // true-size Greenland at latitude L: equal-area shape scaled by Mercator scale at L (k/cos L)
+ const m=ease(u/.75);const lat=lerp(72,6,m),lon=lerp(-41,-33,m);const sc=CAM.k/Math.cos(lat*R);const ctr=merc([lon,lat]);
+ const gA=eqA(-41,72);const mg=ease(cl(u*4));
+ const fn=p=>{const e=gA(p),s=merc(p);return [lerp(s[0],ctr[0]+e[0]*sc,mg),lerp(s[1],ctr[1]+e[1]*sc,mg)]};
+ ctx.save();ctx.shadowColor='rgba(60,35,10,.4)';ctx.shadowBlur=26;ctx.shadowOffsetY=14;ctx.fillStyle=HL;polyPath(G.gl,fn,4);ctx.fill();ctx.restore();ctx.strokeStyle=INK;ctx.lineWidth=2.6;polyPath(G.gl,fn,4);ctx.stroke();
+ label('Greenland, true size',ctr[0]-40,ctr[1]-sc*0.27-40,58,cl((u-.75)/.15));
+ cartouche('No flat map is perfect.',cl((u-.62)/.12),300,92);
+}
+// ---------- TIMELINE ----------
+let LAST=null;
+window.render=function(t){
+ const b=S; // beat starts
+ if(t<b[1]-0.15){ // HOOK 1
+  scOpening(t,{lab:1,head:1});
+ } else if(t<b[2]-0.15){ // HOOK 2: compare true sizes
+  const u=(t-(b[1]-0.15))/(b[2]-b[1]);scCompare(t,cl(u*1.25));
+ } else if(t<b[3]-0.15){ // HOOK 3: orange peel
+  const u=(t-(b[2]-0.15))/(b[3]-b[2]);scOrange(t,u);
+ } else if(t<b[4]-0.15){ // REVEAL: globe then flatten
+  const d=b[4]-b[3];const lt=t-(b[3]-0.15);const split=WORD('flat',b[3]+2.2);
+  if(t<split) scGlobe(t,lt/d,0); else scGlobe(t,cl((t-WORD('Mercator',split+2))/((b[4]-0.6)-WORD('Mercator',split+2))),1);
+ } else if(t<b[5]-0.15){ // PAYOFF
+  const u=(t-(b[4]-0.15))/(b[5]-b[4]);scTrue(t,u);
+ } else { // LOOP BACK: ends on the exact opening frame
+  const tot=T.total;const u=cl((t-(b[5]-0.15))/(tot-0.35-(b[5]-0.15)));
+  CAM={...CAM0};ctx.drawImage(bg,0,0);world(1,eout(u/.3));
+  label('Greenland',merc([-41,73])[0],merc([-41,73])[1],58,eout((u-.2)/.3),'#FFF4DC');label('Africa',merc([20,4])[0],merc([20,4])[1],68,eout((u-.2)/.3),'#FFF4DC');
+  compass(960,1650,.6,0,1);cartouche('Same size?',eout((u-.35)/.3));
+ }
+};
+function WORD(w,fallback){const L=window.WORDS||[];const a=L.find(x=>x[0].toLowerCase().replace(/[^a-z]/g,'')===w.toLowerCase()&&x[1]>fallback-3);return a?a[1]:fallback}
+window.init=async()=>{const t=await (await fetch('js/countries-50m.json')).json();const fc=topojson.feature(t,t.objects.countries).features;
+ const isAF=g=>AF.has(+g.id)||g.properties.name==='Somaliland';
+ G={fc,gl:fc.find(f=>f.id==='304'),af:{type:'Feature',geometry:topojson.merge(t,t.objects.countries.geometries.filter(isAF))},land:[{type:'Feature',geometry:topojson.merge(t,t.objects.countries.geometries)}]};
+ // drop Antarctica from view clutter? keep but it is clamped by mercY
+ await Promise.all([document.fonts.load('50px Serif'),document.fonts.load('50px SerifI')]);window.READY=true};
+</script></body></html>
