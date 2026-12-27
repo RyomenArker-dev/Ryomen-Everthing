@@ -1,0 +1,122 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Tight,96,&H00FFFFFF,&H00FFFFFF,&H00442A1D,&H80442A1D,1,0,0,0,100,100,2,0,1,4.5,4,2,70,70,215,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,-1:59:59.95,0:00:00.48,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} YEAR ENDS
+Dialogue: 0,0:00:00.48,0:00:00.66,Cap,,0,0,0,,A {\c&H00406AFF&\fscx108\fscy108}YEAR{\c&H00FFFFFF&\fscx100\fscy100} ENDS
+Dialogue: 0,0:00:00.66,0:00:00.92,Cap,,0,0,0,,A YEAR {\c&H00406AFF&\fscx108\fscy108}ENDS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.95,0:00:01.24,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100} 00.
+Dialogue: 0,0:00:01.24,0:00:02.26,Cap,,0,0,0,,IN {\c&H00406AFF&\fscx108\fscy108}00.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.31,0:00:02.64,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}EVERYONE{\c&H00FFFFFF&\fscx100\fscy100} SAYS IT
+Dialogue: 0,0:00:02.64,0:00:02.84,Cap,,0,0,0,,EVERYONE {\c&H00406AFF&\fscx108\fscy108}SAYS{\c&H00FFFFFF&\fscx100\fscy100} IT
+Dialogue: 0,0:00:02.84,0:00:02.90,Cap,,0,0,0,,EVERYONE SAYS {\c&H00406AFF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.93,0:00:03.18,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}MUST{\c&H00FFFFFF&\fscx100\fscy100} BE A
+Dialogue: 0,0:00:03.18,0:00:03.42,Cap,,0,0,0,,MUST {\c&H00406AFF&\fscx108\fscy108}BE{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:03.42,0:00:03.54,Cap,,0,0,0,,MUST BE {\c&H00406AFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.57,0:00:03.78,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}LEAP{\c&H00FFFFFF&\fscx100\fscy100} YEAR BECAUSE
+Dialogue: 0,0:00:03.78,0:00:04.18,Cap,,0,0,0,,LEAP {\c&H00406AFF&\fscx108\fscy108}YEAR{\c&H00FFFFFF&\fscx100\fscy100} BECAUSE
+Dialogue: 0,0:00:04.18,0:00:04.40,Cap,,0,0,0,,LEAP YEAR {\c&H00406AFF&\fscx108\fscy108}BECAUSE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.43,0:00:04.68,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} DIVIDES BY
+Dialogue: 0,0:00:04.68,0:00:05.00,Cap,,0,0,0,,IT {\c&H00406AFF&\fscx108\fscy108}DIVIDES{\c&H00FFFFFF&\fscx100\fscy100} BY
+Dialogue: 0,0:00:05.00,0:00:05.22,Cap,,0,0,0,,IT DIVIDES {\c&H00406AFF&\fscx108\fscy108}BY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.25,0:00:05.74,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}FOUR.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.77,0:00:06.12,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}NOT{\c&H00FFFFFF&\fscx100\fscy100} SO FAST.
+Dialogue: 0,0:00:06.12,0:00:06.48,Cap,,0,0,0,,NOT {\c&H00406AFF&\fscx108\fscy108}SO{\c&H00FFFFFF&\fscx100\fscy100} FAST.
+Dialogue: 0,0:00:06.48,0:00:07.16,Cap,,0,0,0,,NOT SO {\c&H00406AFF&\fscx108\fscy108}FAST.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.45,0:00:07.64,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} YEAR 1900
+Dialogue: 0,0:00:07.64,0:00:07.82,Cap,,0,0,0,,THE {\c&H00406AFF&\fscx108\fscy108}YEAR{\c&H00FFFFFF&\fscx100\fscy100} 1900
+Dialogue: 0,0:00:07.82,0:00:08.32,Cap,,0,0,0,,THE YEAR {\c&H00406AFF&\fscx108\fscy108}1900{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.35,0:00:08.70,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}WAS{\c&H00FFFFFF&\fscx100\fscy100} NOT A
+Dialogue: 0,0:00:08.70,0:00:08.92,Cap,,0,0,0,,WAS {\c&H00406AFF&\fscx108\fscy108}NOT{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:08.92,0:00:08.98,Cap,,0,0,0,,WAS NOT {\c&H00406AFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.01,0:00:09.22,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}LEAP{\c&H00FFFFFF&\fscx100\fscy100} YEAR,
+Dialogue: 0,0:00:09.22,0:00:09.66,Cap,,0,0,0,,LEAP {\c&H00406AFF&\fscx108\fscy108}YEAR,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.69,0:00:09.96,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}BUT{\c&H00FFFFFF&\fscx100\fscy100} 2000 WAS.
+Dialogue: 0,0:00:09.96,0:00:10.40,Cap,,0,0,0,,BUT {\c&H00406AFF&\fscx108\fscy108}2000{\c&H00FFFFFF&\fscx100\fscy100} WAS.
+Dialogue: 0,0:00:10.40,0:00:10.98,Cap,,0,0,0,,BUT 2000 {\c&H00406AFF&\fscx108\fscy108}WAS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.01,0:00:11.28,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}WHY{\c&H00FFFFFF&\fscx100\fscy100} DID THE
+Dialogue: 0,0:00:11.28,0:00:11.42,Cap,,0,0,0,,WHY {\c&H00406AFF&\fscx108\fscy108}DID{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:11.42,0:00:11.52,Cap,,0,0,0,,WHY DID {\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.55,0:00:11.76,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}RULE{\c&H00FFFFFF&\fscx100\fscy100} CHANGE?
+Dialogue: 0,0:00:11.76,0:00:12.64,Cap,,0,0,0,,RULE {\c&H00406AFF&\fscx108\fscy108}CHANGE?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.91,0:00:13.08,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} IS BECAUSE
+Dialogue: 0,0:00:13.08,0:00:13.28,Cap,,0,0,0,,IT {\c&H00406AFF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100} BECAUSE
+Dialogue: 0,0:00:13.28,0:00:13.44,Cap,,0,0,0,,IT IS {\c&H00406AFF&\fscx108\fscy108}BECAUSE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.47,0:00:13.88,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}EARTH{\c&H00FFFFFF&\fscx100\fscy100} DOES NOT
+Dialogue: 0,0:00:13.88,0:00:14.20,Cap,,0,0,0,,EARTH {\c&H00406AFF&\fscx108\fscy108}DOES{\c&H00FFFFFF&\fscx100\fscy100} NOT
+Dialogue: 0,0:00:14.20,0:00:14.32,Cap,,0,0,0,,EARTH DOES {\c&H00406AFF&\fscx108\fscy108}NOT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.35,0:00:14.62,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}TAKE{\c&H00FFFFFF&\fscx100\fscy100} EXACTLY 365.25
+Dialogue: 0,0:00:14.62,0:00:15.14,Cap,,0,0,0,,TAKE {\c&H00406AFF&\fscx108\fscy108}EXACTLY{\c&H00FFFFFF&\fscx100\fscy100} 365.25
+Dialogue: 0,0:00:15.14,0:00:16.80,Cap,,0,0,0,,TAKE EXACTLY {\c&H00406AFF&\fscx108\fscy108}365.25{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.83,0:00:17.26,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}DAYS{\c&H00FFFFFF&\fscx100\fscy100} TO GO
+Dialogue: 0,0:00:17.26,0:00:17.48,Cap,,0,0,0,,DAYS {\c&H00406AFF&\fscx108\fscy108}TO{\c&H00FFFFFF&\fscx100\fscy100} GO
+Dialogue: 0,0:00:17.48,0:00:17.54,Cap,,0,0,0,,DAYS TO {\c&H00406AFF&\fscx108\fscy108}GO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.57,0:00:17.86,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}AROUND{\c&H00FFFFFF&\fscx100\fscy100} THE SUN.
+Dialogue: 0,0:00:17.86,0:00:18.10,Cap,,0,0,0,,AROUND {\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} SUN.
+Dialogue: 0,0:00:18.10,0:00:18.66,Cap,,0,0,0,,AROUND THE {\c&H00406AFF&\fscx108\fscy108}SUN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.93,0:00:19.12,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} GREGORIAN RULE
+Dialogue: 0,0:00:19.12,0:00:19.56,Cap,,0,0,0,,THE {\c&H00406AFF&\fscx108\fscy108}GREGORIAN{\c&H00FFFFFF&\fscx100\fscy100} RULE
+Dialogue: 0,0:00:19.56,0:00:19.76,Cap,,0,0,0,,THE GREGORIAN {\c&H00406AFF&\fscx108\fscy108}RULE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.79,0:00:20.46,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}SAYS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.49,0:00:20.94,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}DIVISIBLE{\c&H00FFFFFF&\fscx100\fscy100} BY FOUR,
+Dialogue: 0,0:00:20.94,0:00:21.22,Cap,,0,0,0,,DIVISIBLE {\c&H00406AFF&\fscx108\fscy108}BY{\c&H00FFFFFF&\fscx100\fscy100} FOUR,
+Dialogue: 0,0:00:21.22,0:00:21.74,Cap,,0,0,0,,DIVISIBLE BY {\c&H00406AFF&\fscx108\fscy108}FOUR,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.77,0:00:22.14,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}USUALLY{\c&H00FFFFFF&\fscx100\fscy100} YES.
+Dialogue: 0,0:00:22.14,0:00:22.78,Cap,,0,0,0,,USUALLY {\c&H00406AFF&\fscx108\fscy108}YES.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.81,0:00:23.26,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}DIVISIBLE{\c&H00FFFFFF&\fscx100\fscy100} BY 100,
+Dialogue: 0,0:00:23.26,0:00:23.50,Cap,,0,0,0,,DIVISIBLE {\c&H00406AFF&\fscx108\fscy108}BY{\c&H00FFFFFF&\fscx100\fscy100} 100,
+Dialogue: 0,0:00:23.50,0:00:24.24,Cap,,0,0,0,,DIVISIBLE BY {\c&H00406AFF&\fscx108\fscy108}100,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.39,0:00:24.90,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}NO.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.93,0:00:25.32,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}UNLESS{\c&H00FFFFFF&\fscx100\fscy100} IT IS
+Dialogue: 0,0:00:25.32,0:00:25.48,Cap,,0,0,0,,UNLESS {\c&H00406AFF&\fscx108\fscy108}IT{\c&H00FFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:25.48,0:00:25.74,Cap,,0,0,0,,UNLESS IT {\c&H00406AFF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.77,0:00:26.06,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}ALSO{\c&H00FFFFFF&\fscx100\fscy100} DIVISIBLE BY
+Dialogue: 0,0:00:26.06,0:00:26.64,Cap,,0,0,0,,ALSO {\c&H00406AFF&\fscx108\fscy108}DIVISIBLE{\c&H00FFFFFF&\fscx100\fscy100} BY
+Dialogue: 0,0:00:26.64,0:00:26.88,Cap,,0,0,0,,ALSO DIVISIBLE {\c&H00406AFF&\fscx108\fscy108}BY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.91,0:00:27.72,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}400.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.93,0:00:28.24,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}THAT{\c&H00FFFFFF&\fscx100\fscy100} IS WHY
+Dialogue: 0,0:00:28.24,0:00:28.42,Cap,,0,0,0,,THAT {\c&H00406AFF&\fscx108\fscy108}IS{\c&H00FFFFFF&\fscx100\fscy100} WHY
+Dialogue: 0,0:00:28.42,0:00:28.52,Cap,,0,0,0,,THAT IS {\c&H00406AFF&\fscx108\fscy108}WHY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.55,0:00:29.10,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}2000{\c&H00FFFFFF&\fscx100\fscy100} WAS A
+Dialogue: 0,0:00:29.10,0:00:29.28,Cap,,0,0,0,,2000 {\c&H00406AFF&\fscx108\fscy108}WAS{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:29.28,0:00:29.38,Cap,,0,0,0,,2000 WAS {\c&H00406AFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.41,0:00:29.62,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}LEAP{\c&H00FFFFFF&\fscx100\fscy100} YEAR.
+Dialogue: 0,0:00:29.62,0:00:30.32,Cap,,0,0,0,,LEAP {\c&H00406AFF&\fscx108\fscy108}YEAR.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.37,0:00:30.48,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}WHILE{\c&H00FFFFFF&\fscx100\fscy100} 1900 AND
+Dialogue: 0,0:00:30.48,0:00:31.04,Cap,,0,0,0,,WHILE {\c&H00406AFF&\fscx108\fscy108}1900{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:31.04,0:00:31.48,Cap,,0,0,0,,WHILE 1900 {\c&H00406AFF&\fscx108\fscy108}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.51,0:00:32.10,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}2100{\c&H00FFFFFF&\fscx100\fscy100} ARE NOT,
+Dialogue: 0,0:00:32.10,0:00:32.34,Cap,,0,0,0,,2100 {\c&H00406AFF&\fscx108\fscy108}ARE{\c&H00FFFFFF&\fscx100\fscy100} NOT,
+Dialogue: 0,0:00:32.34,0:00:32.90,Cap,,0,0,0,,2100 ARE {\c&H00406AFF&\fscx108\fscy108}NOT,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.93,0:00:33.14,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} RULE KEEPS
+Dialogue: 0,0:00:33.14,0:00:33.28,Cap,,0,0,0,,THE {\c&H00406AFF&\fscx108\fscy108}RULE{\c&H00FFFFFF&\fscx100\fscy100} KEEPS
+Dialogue: 0,0:00:33.28,0:00:33.50,Cap,,0,0,0,,THE RULE {\c&H00406AFF&\fscx108\fscy108}KEEPS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.53,0:00:33.86,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} CALENDAR CLOSER
+Dialogue: 0,0:00:33.86,0:00:34.08,Cap,,0,0,0,,THE {\c&H00406AFF&\fscx108\fscy108}CALENDAR{\c&H00FFFFFF&\fscx100\fscy100} CLOSER
+Dialogue: 0,0:00:34.08,0:00:34.50,Cap,,0,0,0,,THE CALENDAR {\c&H00406AFF&\fscx108\fscy108}CLOSER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.53,0:00:34.78,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}TO{\c&H00FFFFFF&\fscx100\fscy100} THE SEASONS.
+Dialogue: 0,0:00:34.78,0:00:34.94,Cap,,0,0,0,,TO {\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} SEASONS.
+Dialogue: 0,0:00:34.94,0:00:35.64,Cap,,0,0,0,,TO THE {\c&H00406AFF&\fscx108\fscy108}SEASONS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.99,0:00:36.32,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}SO{\c&H00FFFFFF&\fscx100\fscy100} WHEN THE
+Dialogue: 0,0:00:36.32,0:00:36.50,Cap,,0,0,0,,SO {\c&H00406AFF&\fscx108\fscy108}WHEN{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:36.50,0:00:36.58,Cap,,0,0,0,,SO WHEN {\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.61,0:00:36.88,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}NEXT{\c&H00FFFFFF&\fscx100\fscy100} YEAR ENDS
+Dialogue: 0,0:00:36.88,0:00:37.06,Cap,,0,0,0,,NEXT {\c&H00406AFF&\fscx108\fscy108}YEAR{\c&H00FFFFFF&\fscx100\fscy100} ENDS
+Dialogue: 0,0:00:37.06,0:00:37.22,Cap,,0,0,0,,NEXT YEAR {\c&H00406AFF&\fscx108\fscy108}ENDS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.25,0:00:37.56,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}IN{\c&H00FFFFFF&\fscx100\fscy100} 00,
+Dialogue: 0,0:00:37.56,0:00:38.38,Cap,,0,0,0,,IN {\c&H00406AFF&\fscx108\fscy108}00,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.41,0:00:38.60,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}DO{\c&H00FFFFFF&\fscx100\fscy100} NOT GUESS.
+Dialogue: 0,0:00:38.60,0:00:38.80,Cap,,0,0,0,,DO {\c&H00406AFF&\fscx108\fscy108}NOT{\c&H00FFFFFF&\fscx100\fscy100} GUESS.
+Dialogue: 0,0:00:38.80,0:00:39.42,Cap,,0,0,0,,DO NOT {\c&H00406AFF&\fscx108\fscy108}GUESS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.45,0:00:39.72,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}ASK{\c&H00FFFFFF&\fscx100\fscy100} THE 400-YEAR
+Dialogue: 0,0:00:39.72,0:00:39.96,Cap,,0,0,0,,ASK {\c&H00406AFF&\fscx108\fscy108}THE{\c&H00FFFFFF&\fscx100\fscy100} 400-YEAR
+Dialogue: 0,0:00:39.96,0:00:40.46,Cap,,0,0,0,,ASK THE {\c&H00406AFF&\fscx108\fscy108}400-YEAR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.49,0:00:41.28,Cap,,0,0,0,,{\c&H00406AFF&\fscx108\fscy108}QUESTION.{\c&H00FFFFFF&\fscx100\fscy100}

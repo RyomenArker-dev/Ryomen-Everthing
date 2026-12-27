@@ -1,0 +1,123 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Tight,96,&H00C6E6F3,&H00C6E6F3,&H0010263B,&H8010263B,1,0,0,0,100,100,2,0,1,4.5,4,2,70,70,215,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,-1:59:59.95,0:00:00.40,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}ON{\c&H00C6E6F3&\fscx100\fscy100} MANY WORLD
+Dialogue: 0,0:00:00.40,0:00:00.82,Cap,,0,0,0,,ON {\c&H0040A8F0&\fscx108\fscy108}MANY{\c&H00C6E6F3&\fscx100\fscy100} WORLD
+Dialogue: 0,0:00:00.82,0:00:01.14,Cap,,0,0,0,,ON MANY {\c&H0040A8F0&\fscx108\fscy108}WORLD{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:01.17,0:00:01.94,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}MAPS,{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:01.97,0:00:02.18,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}GREENLAND{\c&H00C6E6F3&\fscx100\fscy100} LOOKS ALMOST
+Dialogue: 0,0:00:02.18,0:00:02.54,Cap,,0,0,0,,GREENLAND {\c&H0040A8F0&\fscx108\fscy108}LOOKS{\c&H00C6E6F3&\fscx100\fscy100} ALMOST
+Dialogue: 0,0:00:02.54,0:00:02.86,Cap,,0,0,0,,GREENLAND LOOKS {\c&H0040A8F0&\fscx108\fscy108}ALMOST{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:02.89,0:00:03.20,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AS{\c&H00C6E6F3&\fscx100\fscy100} BIG AS
+Dialogue: 0,0:00:03.20,0:00:03.36,Cap,,0,0,0,,AS {\c&H0040A8F0&\fscx108\fscy108}BIG{\c&H00C6E6F3&\fscx100\fscy100} AS
+Dialogue: 0,0:00:03.36,0:00:03.56,Cap,,0,0,0,,AS BIG {\c&H0040A8F0&\fscx108\fscy108}AS{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:03.59,0:00:04.48,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AFRICA.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:05.47,0:00:05.74,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AFRICA{\c&H00C6E6F3&\fscx100\fscy100} IS ACTUALLY
+Dialogue: 0,0:00:05.74,0:00:06.16,Cap,,0,0,0,,AFRICA {\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100} ACTUALLY
+Dialogue: 0,0:00:06.16,0:00:06.68,Cap,,0,0,0,,AFRICA IS {\c&H0040A8F0&\fscx108\fscy108}ACTUALLY{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:06.71,0:00:07.18,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}ABOUT{\c&H00C6E6F3&\fscx100\fscy100} 14 TIMES
+Dialogue: 0,0:00:07.18,0:00:07.68,Cap,,0,0,0,,ABOUT {\c&H0040A8F0&\fscx108\fscy108}14{\c&H00C6E6F3&\fscx100\fscy100} TIMES
+Dialogue: 0,0:00:07.68,0:00:07.98,Cap,,0,0,0,,ABOUT 14 {\c&H0040A8F0&\fscx108\fscy108}TIMES{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:08.01,0:00:08.82,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}LARGER.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:08.85,0:00:09.10,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}SO{\c&H00C6E6F3&\fscx100\fscy100} WHY DOES
+Dialogue: 0,0:00:09.10,0:00:09.30,Cap,,0,0,0,,SO {\c&H0040A8F0&\fscx108\fscy108}WHY{\c&H00C6E6F3&\fscx100\fscy100} DOES
+Dialogue: 0,0:00:09.30,0:00:09.42,Cap,,0,0,0,,SO WHY {\c&H0040A8F0&\fscx108\fscy108}DOES{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:09.45,0:00:09.66,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} MAP MAKE
+Dialogue: 0,0:00:09.66,0:00:09.76,Cap,,0,0,0,,THE {\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100} MAKE
+Dialogue: 0,0:00:09.76,0:00:09.96,Cap,,0,0,0,,THE MAP {\c&H0040A8F0&\fscx108\fscy108}MAKE{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:09.99,0:00:10.46,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}GREENLAND{\c&H00C6E6F3&\fscx100\fscy100} LOOK ENORMOUS?
+Dialogue: 0,0:00:10.46,0:00:10.68,Cap,,0,0,0,,GREENLAND {\c&H0040A8F0&\fscx108\fscy108}LOOK{\c&H00C6E6F3&\fscx100\fscy100} ENORMOUS?
+Dialogue: 0,0:00:10.68,0:00:11.44,Cap,,0,0,0,,GREENLAND LOOK {\c&H0040A8F0&\fscx108\fscy108}ENORMOUS?{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:11.95,0:00:12.20,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}TRY{\c&H00C6E6F3&\fscx100\fscy100} FLATTENING AN
+Dialogue: 0,0:00:12.20,0:00:12.70,Cap,,0,0,0,,TRY {\c&H0040A8F0&\fscx108\fscy108}FLATTENING{\c&H00C6E6F3&\fscx100\fscy100} AN
+Dialogue: 0,0:00:12.70,0:00:12.82,Cap,,0,0,0,,TRY FLATTENING {\c&H0040A8F0&\fscx108\fscy108}AN{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:12.85,0:00:13.14,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}ORANGE{\c&H00C6E6F3&\fscx100\fscy100} PEEL WITHOUT
+Dialogue: 0,0:00:13.14,0:00:13.42,Cap,,0,0,0,,ORANGE {\c&H0040A8F0&\fscx108\fscy108}PEEL{\c&H00C6E6F3&\fscx100\fscy100} WITHOUT
+Dialogue: 0,0:00:13.42,0:00:13.72,Cap,,0,0,0,,ORANGE PEEL {\c&H0040A8F0&\fscx108\fscy108}WITHOUT{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:13.75,0:00:14.10,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}TEARING{\c&H00C6E6F3&\fscx100\fscy100} OR STRETCHING
+Dialogue: 0,0:00:14.10,0:00:14.40,Cap,,0,0,0,,TEARING {\c&H0040A8F0&\fscx108\fscy108}OR{\c&H00C6E6F3&\fscx100\fscy100} STRETCHING
+Dialogue: 0,0:00:14.40,0:00:14.62,Cap,,0,0,0,,TEARING OR {\c&H0040A8F0&\fscx108\fscy108}STRETCHING{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:14.65,0:00:15.44,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}IT.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:15.77,0:00:16.42,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}A{\c&H00C6E6F3&\fscx100\fscy100} GLOBE IS
+Dialogue: 0,0:00:16.42,0:00:16.82,Cap,,0,0,0,,A {\c&H0040A8F0&\fscx108\fscy108}GLOBE{\c&H00C6E6F3&\fscx100\fscy100} IS
+Dialogue: 0,0:00:16.82,0:00:17.04,Cap,,0,0,0,,A GLOBE {\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:17.07,0:00:17.50,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}CURVED,{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:17.53,0:00:17.80,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}BUT{\c&H00C6E6F3&\fscx100\fscy100} A FLAT
+Dialogue: 0,0:00:17.80,0:00:18.00,Cap,,0,0,0,,BUT {\c&H0040A8F0&\fscx108\fscy108}A{\c&H00C6E6F3&\fscx100\fscy100} FLAT
+Dialogue: 0,0:00:18.00,0:00:18.10,Cap,,0,0,0,,BUT A {\c&H0040A8F0&\fscx108\fscy108}FLAT{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:18.13,0:00:18.44,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100} IS FLAT.
+Dialogue: 0,0:00:18.44,0:00:18.76,Cap,,0,0,0,,MAP {\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100} FLAT.
+Dialogue: 0,0:00:18.76,0:00:19.24,Cap,,0,0,0,,MAP IS {\c&H0040A8F0&\fscx108\fscy108}FLAT.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:19.27,0:00:19.60,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}EVERY{\c&H00C6E6F3&\fscx100\fscy100} MAP PROJECTION
+Dialogue: 0,0:00:19.60,0:00:19.86,Cap,,0,0,0,,EVERY {\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100} PROJECTION
+Dialogue: 0,0:00:19.86,0:00:20.22,Cap,,0,0,0,,EVERY MAP {\c&H0040A8F0&\fscx108\fscy108}PROJECTION{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:20.25,0:00:20.64,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}HAS{\c&H00C6E6F3&\fscx100\fscy100} TO DISTORT
+Dialogue: 0,0:00:20.64,0:00:20.86,Cap,,0,0,0,,HAS {\c&H0040A8F0&\fscx108\fscy108}TO{\c&H00C6E6F3&\fscx100\fscy100} DISTORT
+Dialogue: 0,0:00:20.86,0:00:21.08,Cap,,0,0,0,,HAS TO {\c&H0040A8F0&\fscx108\fscy108}DISTORT{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:21.11,0:00:21.80,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}SOMETHING.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:21.83,0:00:21.98,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} MERCATOR PROJECTION
+Dialogue: 0,0:00:21.98,0:00:22.48,Cap,,0,0,0,,THE {\c&H0040A8F0&\fscx108\fscy108}MERCATOR{\c&H00C6E6F3&\fscx100\fscy100} PROJECTION
+Dialogue: 0,0:00:22.48,0:00:22.88,Cap,,0,0,0,,THE MERCATOR {\c&H0040A8F0&\fscx108\fscy108}PROJECTION{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:22.91,0:00:23.42,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}STRETCHES{\c&H00C6E6F3&\fscx100\fscy100} AREAS MORE
+Dialogue: 0,0:00:23.42,0:00:23.82,Cap,,0,0,0,,STRETCHES {\c&H0040A8F0&\fscx108\fscy108}AREAS{\c&H00C6E6F3&\fscx100\fscy100} MORE
+Dialogue: 0,0:00:23.82,0:00:24.04,Cap,,0,0,0,,STRETCHES AREAS {\c&H0040A8F0&\fscx108\fscy108}MORE{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:24.07,0:00:24.32,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AS{\c&H00C6E6F3&\fscx100\fscy100} YOU MOVE
+Dialogue: 0,0:00:24.32,0:00:24.50,Cap,,0,0,0,,AS {\c&H0040A8F0&\fscx108\fscy108}YOU{\c&H00C6E6F3&\fscx100\fscy100} MOVE
+Dialogue: 0,0:00:24.50,0:00:24.58,Cap,,0,0,0,,AS YOU {\c&H0040A8F0&\fscx108\fscy108}MOVE{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:24.61,0:00:24.90,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}TOWARD{\c&H00C6E6F3&\fscx100\fscy100} THE POLES.
+Dialogue: 0,0:00:24.90,0:00:25.08,Cap,,0,0,0,,TOWARD {\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} POLES.
+Dialogue: 0,0:00:25.08,0:00:25.68,Cap,,0,0,0,,TOWARD THE {\c&H0040A8F0&\fscx108\fscy108}POLES.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:25.99,0:00:26.26,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THAT{\c&H00C6E6F3&\fscx100\fscy100} MAKES GREENLAND
+Dialogue: 0,0:00:26.26,0:00:26.52,Cap,,0,0,0,,THAT {\c&H0040A8F0&\fscx108\fscy108}MAKES{\c&H00C6E6F3&\fscx100\fscy100} GREENLAND
+Dialogue: 0,0:00:26.52,0:00:26.86,Cap,,0,0,0,,THAT MAKES {\c&H0040A8F0&\fscx108\fscy108}GREENLAND{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:26.89,0:00:27.26,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}LOOK{\c&H00C6E6F3&\fscx100\fscy100} MUCH LARGER
+Dialogue: 0,0:00:27.26,0:00:27.54,Cap,,0,0,0,,LOOK {\c&H0040A8F0&\fscx108\fscy108}MUCH{\c&H00C6E6F3&\fscx100\fscy100} LARGER
+Dialogue: 0,0:00:27.54,0:00:27.80,Cap,,0,0,0,,LOOK MUCH {\c&H0040A8F0&\fscx108\fscy108}LARGER{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:27.83,0:00:28.10,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THAN{\c&H00C6E6F3&\fscx100\fscy100} ITS REAL
+Dialogue: 0,0:00:28.10,0:00:28.32,Cap,,0,0,0,,THAN {\c&H0040A8F0&\fscx108\fscy108}ITS{\c&H00C6E6F3&\fscx100\fscy100} REAL
+Dialogue: 0,0:00:28.32,0:00:28.54,Cap,,0,0,0,,THAN ITS {\c&H0040A8F0&\fscx108\fscy108}REAL{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:28.57,0:00:28.94,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AREA{\c&H00C6E6F3&\fscx100\fscy100} COMPARED WITH
+Dialogue: 0,0:00:28.94,0:00:29.36,Cap,,0,0,0,,AREA {\c&H0040A8F0&\fscx108\fscy108}COMPARED{\c&H00C6E6F3&\fscx100\fscy100} WITH
+Dialogue: 0,0:00:29.36,0:00:29.50,Cap,,0,0,0,,AREA COMPARED {\c&H0040A8F0&\fscx108\fscy108}WITH{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:29.53,0:00:29.98,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}COUNTRIES{\c&H00C6E6F3&\fscx100\fscy100} NEAR THE
+Dialogue: 0,0:00:29.98,0:00:30.22,Cap,,0,0,0,,COUNTRIES {\c&H0040A8F0&\fscx108\fscy108}NEAR{\c&H00C6E6F3&\fscx100\fscy100} THE
+Dialogue: 0,0:00:30.22,0:00:30.40,Cap,,0,0,0,,COUNTRIES NEAR {\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:30.43,0:00:31.08,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}EQUATOR.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:31.11,0:00:31.28,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} MAP IS
+Dialogue: 0,0:00:31.28,0:00:31.50,Cap,,0,0,0,,THE {\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100} IS
+Dialogue: 0,0:00:31.50,0:00:31.64,Cap,,0,0,0,,THE MAP {\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:31.67,0:00:32.04,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}USEFUL{\c&H00C6E6F3&\fscx100\fscy100} FOR NAVIGATION
+Dialogue: 0,0:00:32.04,0:00:32.28,Cap,,0,0,0,,USEFUL {\c&H0040A8F0&\fscx108\fscy108}FOR{\c&H00C6E6F3&\fscx100\fscy100} NAVIGATION
+Dialogue: 0,0:00:32.28,0:00:32.72,Cap,,0,0,0,,USEFUL FOR {\c&H0040A8F0&\fscx108\fscy108}NAVIGATION{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:32.75,0:00:33.18,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}BUT{\c&H00C6E6F3&\fscx100\fscy100} NOT PERFECT
+Dialogue: 0,0:00:33.18,0:00:33.46,Cap,,0,0,0,,BUT {\c&H0040A8F0&\fscx108\fscy108}NOT{\c&H00C6E6F3&\fscx100\fscy100} PERFECT
+Dialogue: 0,0:00:33.46,0:00:33.68,Cap,,0,0,0,,BUT NOT {\c&H0040A8F0&\fscx108\fscy108}PERFECT{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:33.71,0:00:34.08,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}FOR{\c&H00C6E6F3&\fscx100\fscy100} AREA COMPARISON.
+Dialogue: 0,0:00:34.08,0:00:34.32,Cap,,0,0,0,,FOR {\c&H0040A8F0&\fscx108\fscy108}AREA{\c&H00C6E6F3&\fscx100\fscy100} COMPARISON.
+Dialogue: 0,0:00:34.32,0:00:35.14,Cap,,0,0,0,,FOR AREA {\c&H0040A8F0&\fscx108\fscy108}COMPARISON.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:35.63,0:00:35.88,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}SO{\c&H00C6E6F3&\fscx100\fscy100} LOOK AT
+Dialogue: 0,0:00:35.88,0:00:36.06,Cap,,0,0,0,,SO {\c&H0040A8F0&\fscx108\fscy108}LOOK{\c&H00C6E6F3&\fscx100\fscy100} AT
+Dialogue: 0,0:00:36.06,0:00:36.12,Cap,,0,0,0,,SO LOOK {\c&H0040A8F0&\fscx108\fscy108}AT{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:36.15,0:00:36.38,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THAT{\c&H00C6E6F3&\fscx100\fscy100} GREENLAND MAP
+Dialogue: 0,0:00:36.38,0:00:36.76,Cap,,0,0,0,,THAT {\c&H0040A8F0&\fscx108\fscy108}GREENLAND{\c&H00C6E6F3&\fscx100\fscy100} MAP
+Dialogue: 0,0:00:36.76,0:00:36.88,Cap,,0,0,0,,THAT GREENLAND {\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:36.91,0:00:37.46,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}AGAIN.{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:37.49,0:00:37.68,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100} THE COUNTRY
+Dialogue: 0,0:00:37.68,0:00:37.88,Cap,,0,0,0,,IS {\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} COUNTRY
+Dialogue: 0,0:00:37.88,0:00:38.08,Cap,,0,0,0,,IS THE {\c&H0040A8F0&\fscx108\fscy108}COUNTRY{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:38.11,0:00:38.56,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}HUGE{\c&H00C6E6F3&\fscx100\fscy100} OR IS
+Dialogue: 0,0:00:38.56,0:00:39.00,Cap,,0,0,0,,HUGE {\c&H0040A8F0&\fscx108\fscy108}OR{\c&H00C6E6F3&\fscx100\fscy100} IS
+Dialogue: 0,0:00:39.00,0:00:39.04,Cap,,0,0,0,,HUGE OR {\c&H0040A8F0&\fscx108\fscy108}IS{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:39.07,0:00:39.28,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}THE{\c&H00C6E6F3&\fscx100\fscy100} MAP STRETCHING
+Dialogue: 0,0:00:39.28,0:00:39.44,Cap,,0,0,0,,THE {\c&H0040A8F0&\fscx108\fscy108}MAP{\c&H00C6E6F3&\fscx100\fscy100} STRETCHING
+Dialogue: 0,0:00:39.44,0:00:39.72,Cap,,0,0,0,,THE MAP {\c&H0040A8F0&\fscx108\fscy108}STRETCHING{\c&H00C6E6F3&\fscx100\fscy100}
+Dialogue: 0,0:00:39.75,0:00:40.28,Cap,,0,0,0,,{\c&H0040A8F0&\fscx108\fscy108}IT?{\c&H00C6E6F3&\fscx100\fscy100}

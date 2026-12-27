@@ -1,0 +1,6 @@
+A year ends in zero zero. Everyone says it must be a leap year, because it divides by four. Not so fast.
+The year nineteen hundred was not a leap year, but two thousand was. Why did the rule change?
+It is because Earth does not take exactly three hundred sixty-five point two five days to go around the Sun.
+The Gregorian rule says: divisible by four, usually yes. Divisible by one hundred, no. Unless it is also divisible by four hundred.
+That is why two thousand was a leap year, while nineteen hundred and twenty-one hundred are not. The rule keeps the calendar closer to the seasons.
+So when the next year ends in zero zero, do not guess. Ask the four hundred year question.
