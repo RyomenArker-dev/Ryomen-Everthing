@@ -67,6 +67,12 @@
       "skillPath": "skills/animation-principles/SKILL.md",
       "computedHash": "140b00a44e08aa7649fb1cce1c48670ff2e76f3889fbac0b5311cc5bb818d7b7"
     },
+    "antialgorithm": {
+      "source": "mankidev/antialgorithm",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "cb5787e48217e6bfdfd7af7ce2e5bae3174e03e43588becd95f4b4b91c3a648a"
+    },
     "ascii-animation": {
       "source": "iart-ai/web-animation-skills",
       "sourceType": "github",

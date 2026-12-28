@@ -87,7 +87,8 @@ Volcano/ByteDance voice-clone option is **paid** — S6 and S10 apply) and `huas
 films as HTML+GSAP code; its `om` CLI is fetched with `npx huashu-motion` at use time — ask first). Video skills need ffmpeg and,
 for some, Remotion/Manim installed at use time (ask first, S6); `talking-head` and the
 ElevenLabs transcription option in `talking-head-b-roll` use **paid** APIs (S6) and S10 applies.
-Our own skills are prefixed `ryomen-`. **Do not edit third-party skills** — they get
+`antialgorithm` (mankidev, MIT) pushes creative choices (names, copy, visuals, layouts) away from the first,
+most average idea; client briefs and our rules still win. Our own skills are prefixed `ryomen-`. **Do not edit third-party skills** — they get
 overwritten on update. Customise behaviour in `ryomen-*` skills instead.
 
 Some third-party skills mention paid tools or APIs (e.g. image generation). Rule S6 applies:
